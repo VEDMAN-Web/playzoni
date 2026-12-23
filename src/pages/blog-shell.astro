@@ -1,0 +1,71 @@
+---
+import TextPage from '../components/TextPage.astro';
+
+// Auto blog (owner, 24 Dec 2026): the page frame (header, footer, styles, SEO tags) that functions/blog/* fill in.
+// Never shown as it is: /blog-shell answers 404 to visitors (functions/blog-shell.ts) and is noindex, so it stays out of
+// the sitemap. The tokens below are replaced by functions/api/_lib/blog.ts.
+const DESCRIPTION = 'PZ_SHELL_DESC'.padEnd(130, '.');
+---
+<TextPage title="PZ_SHELL_TITLE" description={DESCRIPTION} canonicalPath="/blog-shell" h1="PZ_SHELL_H1" noindex>
+  <div class="pz-blog">PZ_SHELL_BODY</div>
+</TextPage>
+
+<style>
+  .pz-blog :global(.post-hero) {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: 0 0 var(--s-4);
+    border-radius: var(--r-card);
+  }
+  .pz-blog :global(.post-meta) {
+    margin: 0 0 var(--s-4);
+    font: var(--t-small);
+    color: var(--c-ink-2);
+  }
+  .pz-blog :global(.post-list) {
+    display: grid;
+    gap: var(--s-4);
+    padding: 0;
+    list-style: none;
+  }
+  .pz-blog :global(.post-card) {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: var(--s-3);
+    align-items: center;
+  }
+  .pz-blog :global(.post-card img) {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: var(--r-tile);
+  }
+  .pz-blog :global(.post-card a) {
+    font: var(--t-h3);
+  }
+  .pz-blog :global(ol),
+  .pz-blog :global(ul:not(.post-list)) {
+    margin: 0 0 var(--s-3);
+    padding-left: var(--s-5);
+  }
+  .pz-blog :global(ol) {
+    list-style: decimal;
+  }
+  .pz-blog :global(ul:not(.post-list)) {
+    list-style: disc;
+  }
+  .pz-blog :global(li) {
+    margin: 0 0 var(--s-2);
+  }
+  .pz-blog :global(.similar) {
+    padding-left: var(--s-5);
+  }
+  .pz-blog :global(.similar li) {
+    min-height: 44px;
+    display: list-item;
+    line-height: 44px;
+  }
+</style>

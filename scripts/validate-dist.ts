@@ -38,6 +38,8 @@ function linkResolves(href: string): boolean {
   const path = decodeURI(href.split('#')[0].split('?')[0]);
   if (path === '' || path === '/') return existsSync(join(DIST, 'index.html'));
   if (path.startsWith('/pagefind/')) return true;
+  // The auto blog is served by Pages Functions (functions/blog/*), not built pages.
+  if (path === '/blog' || path.startsWith('/blog/')) return true;
   const base = join(DIST, path);
   return existsSync(base + '.html') || existsSync(join(base, 'index.html')) || (existsSync(base) && statSync(base).isFile());
 }

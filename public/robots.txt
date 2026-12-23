@@ -12,3 +12,4 @@ User-agent: CCBot
 Disallow: /
 
 Sitemap: https://playzoni.com/sitemap-index.xml
+Sitemap: https://playzoni.com/sitemap-blog.xml

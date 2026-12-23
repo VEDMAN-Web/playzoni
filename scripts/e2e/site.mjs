@@ -238,7 +238,7 @@ await interactions(browser, sample);
 // Internal links: each one once.
 const bad = [];
 for (const href of links) {
-  if (!href || href === '/' || href.startsWith('/cdn-cgi/')) continue; // Cloudflare Access sign-out only exists on Cloudflare
+  if (!href || href === '/' || href.startsWith('/cdn-cgi/') || href === '/blog' || href.startsWith('/blog/')) continue; // Cloudflare Access sign-out only exists on Cloudflare
   const r = await req.get(BASE + href, { maxRedirects: 3 });
   if (r.status() >= 400) bad.push(`${r.status()} ${href}`);
 }
