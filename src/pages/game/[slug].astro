@@ -59,7 +59,6 @@ const chips = d.categories
 const related = relatedGames(entry, games, 48);
 const toItem = (g: (typeof games)[number]): GridItem => ({ kind: 'game', title: g.data.title, slug: g.data.slug, ...previewFields(g.data) });
 const tiles = related.map(toItem);
-const adsEnabled = import.meta.env.PUBLIC_ADS_ENABLED === 'true';
 
 const { Content } = await render(entry);
 const isoDate = (date: Date): string => date.toISOString().slice(0, 10);
@@ -138,19 +137,16 @@ try {
 }
 const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
 ---
-<BaseLayout title={title} description={d.description} canonicalPath={`/game/${slug}`} ogImage={ogImage} mainClass="has-grid" preconnect={embedOrigin} htmlStyle={htmlStyle}>
+<BaseLayout title={title} description={d.description} canonicalPath={`/game/${slug}`} ogImage={ogImage} mainClass="has-grid" preconnect={embedOrigin} ads={true} htmlStyle={htmlStyle}>
   <Header slot="header" box={false} />
 
   <GameGrid items={tiles} mode="mosaic" navBox={true} eagerCount={0} priorityFirst={false} label="More games like this">
     <div slot="lead" class="player-cell" data-pagefind-ignore>
       <Player title={d.title} slug={slug!} developer={d.developer} embedUrl={d.embedUrl} aspect={d.aspect} modes={modeLabels.map((m) => m.short)} />
     </div>
-    {adsEnabled && (
-      <div slot="lead" class="ad-cell ad-cell-side"><AdSlot variant="side" /></div>
-    )}
-    {adsEnabled && (
-      <div slot="lead" class="ad-cell ad-cell-strip"><AdSlot variant="strip" /></div>
-    )}
+    <div slot="lead" class="ad-cell ad-cell-side" data-pagefind-ignore><AdSlot variant="side" /></div>
+    <div slot="lead" class="ad-cell ad-cell-strip" data-pagefind-ignore><AdSlot variant="strip" /></div>
+    <div slot="lead" class="ad-cell ad-cell-phone" data-pagefind-ignore><AdSlot variant="phone" /></div>
   </GameGrid>
 
   <article class="text-card" data-pagefind-body>
@@ -232,6 +228,10 @@ const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
 
   <JsonLd data={jsonLd} />
   <Footer slot="footer" />
+  <script>
+    import { startAds } from '../../lib/ads';
+    startAds();
+  </script>
 </BaseLayout>
 
 <style>
@@ -253,6 +253,17 @@ const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
     display: none;
     min-width: 0;
   }
+  /* Phones and tablets: one ad in its own row under the player. */
+  @media (max-width: 1059px) {
+    :global(.ads-phone) .ad-cell-phone {
+      display: block;
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    :global(.ads-phone .grid:has(> .player-cell)) {
+      grid-template-rows: auto auto;
+    }
+  }
   /* From 1060px (at least 9 columns, even with a scrollbar): the nav box takes columns 1-2 of row 1; the player is 7x4
      cells (754x424, exactly 16:9) starting at column 3; the bar hangs below the frame in a fifth row, then the 7x1 ad strip. Tiles fill the rest. */
   @media (min-width: 1060px) {
@@ -261,15 +272,23 @@ const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
       grid-row: 1 / span 5;
     }
     .ad-cell-strip {
-      display: block;
       grid-column: 3 / span 7;
       grid-row: 6;
+    }
+  }
+  @media (min-width: 1060px) {
+    :global(.ads-strip) .ad-cell-strip {
+      display: block;
+    }
+  }
+  @media (min-width: 1352px) {
+    :global(.ads-side) .ad-cell-side {
+      display: block;
     }
   }
   /* From 1352px (12 columns) there is room for the 3x3 ad block to the right of the player. */
   @media (min-width: 1352px) {
     .ad-cell-side {
-      display: block;
       grid-column: 10 / span 3;
       grid-row: 1 / span 3;
     }

@@ -1,20 +1,16 @@
 ---
-// Reserved ad block (docs/DESIGN.md §V2.4, docs/PRD.md §11). Renders nothing unless PUBLIC_ADS_ENABLED is 'true'.
-// "side" fills the 2x2 cells to the right of the player; "strip" fills the 6x1 cells under it. The box keeps its
-// size so the page never jumps when an ad arrives. No ad code is loaded here yet (T6.1).
+// Reserved ad block on game pages (docs/DESIGN.md §V2.4, docs/PRD.md §11). Hidden until /ads-boot.js says ads run for this
+// visitor (the page's CSS opens the box before the first paint, so nothing jumps). src/lib/ads.ts puts the ad in.
 interface Props {
-  variant: 'side' | 'strip';
+  variant: 'side' | 'strip' | 'phone';
 }
 
 const { variant } = Astro.props;
-const enabled = import.meta.env.PUBLIC_ADS_ENABLED === 'true';
 ---
-{enabled && (
-  <div class={`ad-slot ad-${variant}`} role="complementary" aria-label="Advertisement">
-    <div class="ad-box"></div>
-    <span class="ad-label" aria-hidden="true">Advertisement</span>
-  </div>
-)}
+<div class={`ad-slot ad-${variant}`} role="complementary" aria-label="Advertisement">
+  <div class="ad-box" data-ad={variant}></div>
+  <span class="ad-label" aria-hidden="true">Advertisement</span>
+</div>
 
 <style>
   /* The label sits under the ad block (10px, wide letter-spacing); beside the wide strip it runs vertically along the right edge. */
@@ -30,6 +26,10 @@ const enabled = import.meta.env.PUBLIC_ADS_ENABLED === 'true';
   .ad-box {
     flex: 1 1 auto;
     min-height: 0;
+    min-width: 0;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
     border-radius: var(--r-card);
     background: color-mix(in srgb, var(--c-surface) 55%, transparent);
   }
@@ -41,6 +41,10 @@ const enabled = import.meta.env.PUBLIC_ADS_ENABLED === 'true';
     letter-spacing: 0.12em;
     text-align: center;
     text-transform: uppercase;
+  }
+  .ad-phone .ad-box {
+    flex: none;
+    height: 100px;
   }
   .ad-strip {
     flex-direction: row;

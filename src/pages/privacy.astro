@@ -1,11 +1,82 @@
 ---
 import TextPage from '../components/TextPage.astro';
 
-// Placeholder until the owner supplies the final text (docs/QUESTIONS.md Q4). Hidden from Google until then.
+// Describes what the site really does (ga.js, src/lib/track.ts, src/lib/ads.ts). Update it when a tag is added or removed.
 const title = 'Privacy Policy | Playzoni';
 const description =
-  'Playzoni privacy information is being finalised. This page will explain what data the site uses and how it is protected once it is ready.';
+  'How Playzoni handles your data: what we measure, how ads and Google cookies work, what games can collect, and the choices you have.';
 ---
-<TextPage title={title} description={description} canonicalPath="/privacy" h1="Privacy Policy" noindex={true}>
-  <p>This page is being finalised.</p>
+<TextPage title={title} description={description} canonicalPath="/privacy" h1="Privacy Policy">
+  <p>Last updated: 24 December 2026.</p>
+  <p>
+    Playzoni (playzoni.com) is run by SparkBeta Tech in Surat, India. This page explains, in plain words, what data the site
+    uses and why. You do not need an account to play, and we do not ask for your name, phone number or address.
+  </p>
+
+  <h2>What we measure ourselves</h2>
+  <p>
+    To see which games people like and to fix problems, we count visits. Your browser gets a random number that does not
+    say who you are. With it we record the pages opened, the games played and for how long, the country and region, the
+    type of device and browser, and the words typed in the site search. We do not store your IP address, and we do not sell
+    this data.
+  </p>
+  <p>
+    You can turn this off: open your profile panel on the site and choose "Do not measure me". We also respect the Global
+    Privacy Control signal from your browser.
+  </p>
+
+  <h2>Google Analytics</h2>
+  <p>
+    We use Google Analytics to count visitors. Its advertising features are off. In Europe, the UK and Switzerland it runs
+    without cookies. "Do not measure me" turns it off too.
+  </p>
+
+  <h2>Ads</h2>
+  <p>
+    Playzoni is free, and ads help pay for it. We may show ads from Google AdSense. Third party vendors, including Google,
+    use cookies to serve ads based on a visitor's earlier visits to this website or other websites. Google's advertising
+    cookies let Google and its partners do this.
+  </p>
+  <p>
+    We ask Google for ads that are not personalised, so they are chosen from the page you are on and not from a profile of
+    you. Google can still use cookies to limit how often you see an ad, to count ads and to stop fraud. You can manage ad
+    personalisation in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a> and at
+    <a href="https://www.aboutads.info" rel="noopener">aboutads.info</a>. Google explains its side in
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data from sites that use its services</a>.
+  </p>
+
+  <h2>The games</h2>
+  <p>
+    Games on Playzoni come from other companies, such as GameMonetize and Playgama, and load in a frame on the game page. A
+    game can show its own ads and can use its own cookies or storage. The privacy policy of that company covers what happens
+    inside the game.
+  </p>
+
+  <h2>What stays on your device</h2>
+  <p>
+    Your recently played games, favourites and play times are saved only in your own browser. You can remove them with
+    "Clear my history" in the profile panel. See the <a href="/cookies">Cookie Policy</a> for the full list.
+  </p>
+
+  <h2>Who helps us run the site</h2>
+  <p>
+    The site is hosted by Cloudflare, which handles technical data such as IP addresses to deliver pages and keep the site
+    safe. These companies can process data in other countries.
+  </p>
+
+  <h2>Children</h2>
+  <p>
+    We do not knowingly collect personal information from children, and we do not ask Google for personalised ads. If you are
+    a parent and think your child has sent us personal information, write to us and we will delete it.
+  </p>
+
+  <h2>Your rights</h2>
+  <p>
+    Depending on where you live, you can ask to see, correct or delete personal data we hold about you, or object to its
+    use. If you emailed us, we have your email address and message, and we delete them when you ask. Write to
+    <a href="mailto:hello@playzoni.com">hello@playzoni.com</a>.
+  </p>
+
+  <h2>Changes</h2>
+  <p>When this policy changes, we update this page and the date at the top.</p>
 </TextPage>
