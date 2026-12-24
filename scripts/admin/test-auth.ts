@@ -2,6 +2,7 @@
 import { clearJwksCache, verifyAccessJwt, type Jwk } from '../../functions/api/_lib/access';
 import { authenticate, guard, roleAllows, type AdminUser } from '../../functions/api/_lib/auth';
 import type { Env, PagesContext } from '../../functions/api/_lib/types';
+import { checkPassword, endSession, passwordProblem, readCookie, sessionCookie, setPassword, startSession } from '../../functions/api/_lib/passwords';
 import { finish, same } from '../test-kit';
 import { openDb } from './d1-shim';
 
@@ -51,6 +52,7 @@ same(roleAllows('analyst', 'editor'), false, 'analyst is read-only');
 same(roleAllows('analyst', 'analyst'), true, 'analyst can read');
 
 const db = openDb();
+const status0 = (r: AdminUser | Response): number => (r instanceof Response ? r.status : 200);
 await db.prepare("INSERT INTO team (email, role) VALUES ('ed@example.com', 'editor'), ('an@example.com', 'analyst')").run();
 const req = (headers: Record<string, string> = {}, method = 'GET', body?: string): Request =>
   new Request('https://playzoni.com/api/admin/x', { method, headers, body });
@@ -62,7 +64,24 @@ same(r1 instanceof Response ? r1.status : 200, 401, 'dev email ignored outside d
 const devEnv: Env = { ...prodEnv, ENVIRONMENT: 'development' };
 same(await authenticate(req(), devEnv), { email: 'ed@example.com', role: 'editor' }, 'dev bypass in development');
 const unset = await authenticate(req(), { DB: db });
-same(unset instanceof Response ? unset.status : 200, 503, 'no Access config -> 503');
+same(unset instanceof Response ? unset.status : 200, 401, 'no sign-in -> 401');
+
+// ID and password sign-in: hash check, session cookie, sign out.
+await setPassword(db, 'ed@example.com', 'correct horse 1');
+same(await checkPassword(db, 'ed@example.com', 'correct horse 1'), true, 'right password accepted');
+same(await checkPassword(db, 'ed@example.com', 'wrong pass 1'), false, 'wrong password refused');
+same(await checkPassword(db, 'nobody', 'correct horse 1'), false, 'unknown ID refused');
+same(passwordProblem('short') !== null, true, 'short password refused');
+const sess1 = await startSession(db, 'ed@example.com');
+const cookie = sessionCookie(sess1).split(';')[0] ?? '';
+same(readCookie(req({ cookie: `a=b; ${cookie}` })), sess1, 'cookie read back');
+same(await authenticate(req({ cookie }), { DB: db }), { email: 'ed@example.com', role: 'editor' }, 'session cookie signs in');
+const sess2 = await startSession(db, 'ed@example.com');
+same(status0(await authenticate(req({ cookie: sessionCookie(sess2).split(';')[0] ?? '' }), { DB: db })), 200, 'two sessions at once');
+await endSession(db, sess1);
+same(status0(await authenticate(req({ cookie }), { DB: db })), 401, 'signed-out cookie refused');
+same(status0(await authenticate(req({ cookie: sessionCookie(sess2).split(';')[0] ?? '' }), { DB: db })), 200, 'other session still on');
+same(status0(await authenticate(req({ cookie: 'pz_admin=forged' }), { DB: db })), 401, 'forged cookie refused');
 
 // Owner from ADMIN_OWNER_EMAILS, team member from table, stranger refused.
 const ownerEnv: Env = { ...prodEnv, ADMIN_OWNER_EMAILS: 'owner@example.com' };

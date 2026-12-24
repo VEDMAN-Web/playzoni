@@ -318,6 +318,7 @@ body.adm {
 .adm input[type='date'],
 .adm input[type='datetime-local'],
 .adm input[type='email'],
+.adm input[type='password'],
 .adm input[type='number'],
 .adm input[type='url'],
 .adm select,

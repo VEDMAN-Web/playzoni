@@ -1,7 +1,7 @@
 ---
 // Admin shell (docs/ADMIN.md §6): sidebar 248px (icons only below 1280px, a bottom sheet on phones), top bar 64px
 // (page title, date range with "compare to previous period", filters, game search, user menu), content max 1440px.
-// Never indexed: noindex,nofollow, not in the sitemap or Pagefind. Cloudflare Access protects /admin*.
+// Never indexed: noindex,nofollow, not in the sitemap or Pagefind. Sign-in: ID and password (/admin/login).
 import '../styles/admin.css';
 import nunitoUrl from '@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2?url';
 import { NAV } from '../admin/nav';
@@ -161,7 +161,7 @@ const { title, screen, range = false, filters = false } = Astro.props;
           <div class="adm-user-menu" hidden data-adm-user-menu>
             <p class="adm-user-email" data-adm-email>Checking sign-in</p>
             <p class="adm-user-role" data-adm-role></p>
-            <a class="adm-btn" href="/cdn-cgi/access/logout">Sign out</a>
+            <button class="adm-btn" type="button" data-adm-signout>Sign out</button>
           </div>
         </div>
       </header>

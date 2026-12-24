@@ -9,13 +9,16 @@ interface Member {
   role: string;
   added_by: string | null;
   added_at: number | null;
+  hasPassword?: boolean;
 }
 
 const ROLE_HELP = 'Owner: everything. Editor: games, categories, home layout, banners. Analyst: can only look.';
+const SIGN_IN_HELP =
+  'Each person signs in at playzoni.com/admin/login with their ID and password, from any computer or phone. Many people can be signed in at the same time.';
 
 export async function startTeam(root: HTMLElement): Promise<void> {
   root.replaceChildren(skeleton(2));
-  let data: { rows: Member[]; fixedOwners: string[]; you: string };
+  let data: { rows: Member[]; fixedOwners: string[]; fixedHasPassword?: Record<string, boolean>; you: string };
   try {
     data = await apiGet<typeof data>('team');
   } catch (error) {
@@ -28,67 +31,88 @@ export async function startTeam(root: HTMLElement): Promise<void> {
     s.value = value;
     return s;
   };
+  const pwText = (has: boolean | undefined): string => (has ? 'Set' : 'Not set yet');
   const rows: Record<string, Cell>[] = [
-    ...data.fixedOwners.map((email) => ({ email, role: 'owner', note: 'Set in Cloudflare', actions: '' })),
-    ...data.rows.map((m) => ({ email: m.email, role: m.role, note: m.added_by ? `Added by ${m.added_by}` : '', actions: '' })),
+    ...data.fixedOwners.map((email) => ({ email, role: 'owner', password: pwText(data.fixedHasPassword?.[email]), note: 'Main owner', actions: '' })),
+    ...data.rows.map((m) => ({ email: m.email, role: m.role, password: pwText(m.hasPassword), note: m.added_by ? `Added by ${m.added_by}` : '', actions: '' })),
   ];
   const table = tableNode(
     {
       id: 'team',
       title: 'Team',
       columns: [
-        { key: 'email', label: 'Email' },
+        { key: 'email', label: 'ID' },
         { key: 'role', label: 'Role' },
+        { key: 'password', label: 'Password' },
         { key: 'note', label: 'Note' },
         { key: 'actions', label: 'Change' },
       ],
       rows,
       empty: 'No team members yet.',
-      note: ROLE_HELP,
+      note: `${ROLE_HELP} ${SIGN_IN_HELP}`,
     },
     undefined,
     (tr, row) => {
       const cell = tr.lastElementChild;
-      if (!cell || row.note === 'Set in Cloudflare') return;
-      const s = roleSelect(String(row.role));
-      s.setAttribute('aria-label', `Role for ${String(row.email)}`);
-      s.addEventListener('change', async () => {
+      if (!cell) return;
+      const pw = el('input', { type: 'password', autocomplete: 'new-password', placeholder: 'New password', 'data-no-dirty': '' });
+      pw.setAttribute('aria-label', `New password for ${String(row.email)}`);
+      const setPw = el('button', { class: 'adm-btn adm-btn-small', type: 'button' }, 'Set password');
+      setPw.addEventListener('click', async () => {
         try {
-          showSaveResult(msg, await apiPost('team', { action: 'role', email: row.email, role: s.value }));
-        } catch (error) {
-          showSaveResult(msg, null, error);
-          s.value = String(row.role);
-        }
-      });
-      const rm = el('button', { class: 'adm-btn adm-btn-small', type: 'button' }, 'Remove');
-      rm.addEventListener('click', async () => {
-        try {
-          showSaveResult(msg, await apiPost('team', { action: 'remove', email: row.email }));
-          setTimeout(() => void startTeam(root), 800);
+          showSaveResult(msg, await apiPost('team', { action: 'password', email: row.email, password: pw.value }));
+          pw.value = '';
+          setTimeout(() => void startTeam(root), 1200);
         } catch (error) {
           showSaveResult(msg, null, error);
         }
       });
+      const parts: HTMLElement[] = [pw, setPw];
+      if (row.note !== 'Main owner') {
+        const s = roleSelect(String(row.role));
+        s.setAttribute('aria-label', `Role for ${String(row.email)}`);
+        s.setAttribute('data-no-dirty', '');
+        s.addEventListener('change', async () => {
+          try {
+            showSaveResult(msg, await apiPost('team', { action: 'role', email: row.email, role: s.value }));
+          } catch (error) {
+            showSaveResult(msg, null, error);
+            s.value = String(row.role);
+          }
+        });
+        const rm = el('button', { class: 'adm-btn adm-btn-small', type: 'button' }, 'Remove');
+        rm.addEventListener('click', async () => {
+          try {
+            showSaveResult(msg, await apiPost('team', { action: 'remove', email: row.email }));
+            setTimeout(() => void startTeam(root), 800);
+          } catch (error) {
+            showSaveResult(msg, null, error);
+          }
+        });
+        parts.push(s, rm);
+      }
       cell.classList.add('is-wide');
-      cell.replaceChildren(el('span', { class: 'adm-form-actions' }, s, rm));
+      cell.replaceChildren(el('span', { class: 'adm-form-actions' }, ...parts));
     },
   );
-  const email = el('input', { type: 'email', autocomplete: 'off', placeholder: 'name@gmail.com' });
-  const role = roleSelect('analyst');
+  const id = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: 'false', placeholder: 'for example: rahul', 'data-no-dirty': '' });
+  const password = el('input', { type: 'password', autocomplete: 'new-password', placeholder: 'At least 8 characters', 'data-no-dirty': '' });
+  const role = roleSelect('editor');
+  role.setAttribute('data-no-dirty', '');
   const result = el('div', { 'aria-live': 'polite' });
   const form = el(
     'form',
     { class: 'adm-form' },
     el('h2', { class: 'adm-card-title' }, 'Add a person'),
-    el('div', { class: 'adm-form-row' }, field('Google email', email), field('Role', role)),
-    el('p', { class: 'adm-hint' }, 'They sign in with Google. Their email must also be on the Cloudflare Access list.'),
+    el('div', { class: 'adm-form-row' }, field('ID', id), field('Password', password), field('Role', role)),
+    el('p', { class: 'adm-hint' }, `IDs use letters, numbers, dots, dashes or @. ${SIGN_IN_HELP}`),
     el('div', { class: 'adm-form-actions' }, el('button', { class: 'adm-btn adm-btn-primary', type: 'submit' }, 'Add')),
     result,
   );
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     try {
-      showSaveResult(result, await apiPost('team', { action: 'add', email: email.value, role: role.value }));
+      showSaveResult(result, await apiPost('team', { action: 'add', email: id.value, role: role.value, password: password.value }));
       setTimeout(() => void startTeam(root), 1200);
     } catch (error) {
       showSaveResult(result, null, error);

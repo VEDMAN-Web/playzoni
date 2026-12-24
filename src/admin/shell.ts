@@ -98,6 +98,13 @@ function wireControls(): void {
 }
 
 async function wireUser(): Promise<void> {
+  $('[data-adm-signout]')?.addEventListener('click', async () => {
+    try {
+      await fetch('/api/admin-logout', { method: 'POST', credentials: 'same-origin' });
+    } finally {
+      location.replace('/admin/login');
+    }
+  });
   const btn = $<HTMLButtonElement>('[data-adm-user-btn]');
   const menu = $('[data-adm-user-menu]');
   btn?.addEventListener('click', () => {
@@ -122,6 +129,11 @@ async function wireUser(): Promise<void> {
     const demo = $('[data-demo]');
     if (demo) demo.hidden = !me.demo;
   } catch (error) {
+    // Not signed in: go to the ID and password page, then come back here.
+    if (error instanceof ApiError && error.status === 401) {
+      location.replace(`/admin/login?next=${encodeURIComponent(location.pathname + location.search)}`);
+      return;
+    }
     const box = $('[data-adm-auth-error]');
     if (box) {
       box.textContent = error instanceof ApiError ? error.message : 'Could not check your sign-in. Check your connection and reload.';
