@@ -18,9 +18,11 @@ interface Props {
   preconnect?: string;
   /** Inline custom properties for <html>, e.g. the game page colours (T5.8). */
   htmlStyle?: string;
+  /** Game pages: load /ads-boot.js before the first paint, so ad boxes are reserved and nothing jumps. */
+  ads?: boolean;
 }
 
-const { title, description, canonicalPath, ogImage, noindex, mainClass, preconnect, htmlStyle } = Astro.props;
+const { title, description, canonicalPath, ogImage, noindex, mainClass, preconnect, htmlStyle, ads = false } = Astro.props;
 
 // Cloudflare Web Analytics beacon only when a token is set (docs/PRD.md §2).
 const cfToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN;
@@ -59,6 +61,7 @@ const adminConfigEnabled = import.meta.env.PUBLIC_ADMIN_CONFIG_ENABLED === 'true
       ) : null
     }
     <script is:inline defer src="/ga.js"></script>
+    {ads && <script is:inline src="/ads-boot.js"></script>}
   </head>
   <body>
     <slot name="header" />

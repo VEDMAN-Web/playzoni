@@ -1,89 +1,92 @@
-// Ads screen extras (docs/ADMIN.md §5.11, ADS-DATA §4 and §7): "Connect AdSense" state, slot on/off per country group
-// (stored now, used by the Phase 11 ad code), and the ads.txt viewer. Numbers come from the analytics part above.
+// Ads screen: connect Google AdSense (publisher ID, ad unit ID), switch ads on or off, choose where they show, and see the
+// live ads.txt. Saved instantly in the "ads" setting; /ads.txt and the game pages read it (functions/api/_lib/ads.ts).
+import type { AdsSetting } from '../../functions/api/_lib/ads';
 import { apiGet, apiPost, can, getMe } from './api';
-import { showSaveResult } from './forms';
+import { field, showSaveResult } from './forms';
 import { el } from './render';
 
-const SLOTS: [string, string][] = [
-  ['G1', 'Game page, right of the player (300x250)'],
-  ['G2', 'Game page, right column tall (300x600)'],
-  ['G3', 'Game page, under the player (728x90)'],
-  ['G4', 'Game page, in related games (300x250)'],
-  ['M1', 'Phone game page, under the cover (320x100)'],
-  ['M2', 'Phone game page, in related games (300x250)'],
-  ['H1', 'Home and lists, after the tiles (728x90 / 320x100)'],
-  ['H2', 'Home, inside the tiles (300x250, desktop)'],
-  ['H3', 'Home and lists, after the 4th row'],
-];
-const GROUPS: [string, string][] = [
-  ['eea-uk-ch', 'EEA, UK, Switzerland'],
-  ['in-br', 'India, Brazil'],
-  ['ru-by', 'Russia, Belarus'],
-  ['rest', 'Rest of the world'],
-];
+// Small (i) button that opens a plain-English explanation under the field.
+function help(label: string, text: string): HTMLElement {
+  return el('details', { class: 'adm-info' }, el('summary', { 'aria-label': `Help: ${label}` }, 'i'), el('p', {}, text));
+}
 
-type AdsSetting = { enabled?: boolean; slots?: Record<string, { on?: boolean; groups?: Record<string, boolean> }> };
+const check = (label: string, on: boolean, disabled: boolean): [HTMLElement, HTMLInputElement] => {
+  const input = el('input', { type: 'checkbox', checked: on, disabled });
+  return [el('label', { class: 'adm-check' }, input, el('span', {}, label)), input];
+};
 
 export async function startAdsExtras(target: HTMLElement): Promise<void> {
-  const [me, settings] = await Promise.all([getMe(), apiGet<{ values: { ads?: AdsSetting } }>('settings')]);
-  const owner = can(me, 'owner');
+  const [me, settings] = await Promise.all([getMe(), apiGet<{ values: { ads?: Partial<AdsSetting> } }>('settings')]);
+  const off = !can(me, 'owner');
   const ads = settings.values.ads ?? {};
-  const master = el('input', { type: 'checkbox', checked: ads.enabled === true, disabled: !owner });
-  const boxes = new Map<string, HTMLInputElement>();
-  const table = el('table', { class: 'adm-table' });
-  table.append(el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, 'Slot'), el('th', { scope: 'col' }, 'On'), ...GROUPS.map(([, t]) => el('th', { scope: 'col' }, t)))));
-  const body = el('tbody');
-  for (const [id, label] of SLOTS) {
-    const slot = ads.slots?.[id] ?? {};
-    const on = el('input', { type: 'checkbox', checked: slot.on === true, disabled: !owner, 'aria-label': `${id} on` });
-    boxes.set(`${id}:on`, on);
-    const tr = el('tr', {}, el('td', { class: 'is-title' }, `${id}: ${label}`), el('td', { 'data-label': 'On' }, el('label', { class: 'adm-check adm-check-box' }, on)));
-    for (const [g, t] of GROUPS) {
-      const box = el('input', { type: 'checkbox', checked: slot.groups?.[g] ?? g !== 'ru-by', disabled: !owner, 'aria-label': `${id} in ${t}` });
-      boxes.set(`${id}:${g}`, box);
-      tr.append(el('td', { 'data-label': t }, el('label', { class: 'adm-check adm-check-box' }, box)));
-    }
-    body.append(tr);
-  }
-  table.append(body);
+  const spots = ads.spots ?? { side: true, strip: true, phone: true };
+
+  const client = el('input', { type: 'text', autocomplete: 'off', spellcheck: 'false', placeholder: 'pub-1234567890123456', disabled: off });
+  client.value = ads.client ?? '';
+  const unit = el('input', { type: 'text', inputmode: 'numeric', autocomplete: 'off', placeholder: '1234567890', disabled: off });
+  unit.value = ads.unit ?? '';
+  const extra = el('textarea', { rows: '4', spellcheck: 'false', placeholder: 'example.com, 12345, DIRECT, abc123', disabled: off });
+  extra.value = ads.extraTxt ?? '';
+  const [enabledRow, enabled] = check('Show ads on the site', ads.enabled === true, off);
+  const [sideRow, side] = check('Computer: right of the game', spots.side, off);
+  const [stripRow, strip] = check('Computer: under the game', spots.strip, off);
+  const [phoneRow, phone] = check('Phone and tablet: under the game', spots.phone, off);
+  const [europeRow, europe] = check('Show ads in Europe, the UK and Switzerland', ads.europe === true, off);
+
+  const status = el('p', { class: 'adm-status', role: 'status' });
+  const paint = (a: Partial<AdsSetting>): void => {
+    status.textContent = a.enabled
+      ? 'Ads are switched on. They show once Google has approved the site.'
+      : a.client
+        ? 'Publisher ID saved. In AdSense, choose the Ads.txt option to verify the site, then ask for a review.'
+        : 'Not connected yet. Start with your Publisher ID.';
+  };
+  paint(ads);
+
+  const txt = el('pre', { class: 'adm-pre' });
+  const loadTxt = async (): Promise<void> => {
+    const r = await fetch('/ads.txt', { cache: 'reload' }).catch(() => null);
+    txt.textContent = r?.ok ? await r.text() : 'Empty. It fills in by itself when you save your Publisher ID.';
+  };
+  void loadTxt();
+
   const result = el('div', { 'aria-live': 'polite' });
-  const save = el('button', { class: 'adm-btn adm-btn-primary', type: 'button', disabled: !owner }, 'Save slots');
-  save.addEventListener('click', async () => {
-    const slots: AdsSetting['slots'] = {};
-    for (const [id] of SLOTS) slots[id] = { on: boxes.get(`${id}:on`)?.checked === true, groups: Object.fromEntries(GROUPS.map(([g]) => [g, boxes.get(`${id}:${g}`)?.checked === true])) };
+  const form = el(
+    'form',
+    { class: 'adm-form' },
+    el('h2', { class: 'adm-card-title' }, 'Google AdSense'),
+    status,
+    el('div', {}, field('Publisher ID', client), help('Publisher ID', 'In AdSense, open Account, then Settings, then Account information. Copy the ID that starts with pub- and paste it here. This connects your site to Google.')),
+    el('div', {}, field('Ad unit ID', unit), help('Ad unit ID', 'After Google approves the site: in AdSense, open Ads, then By ad unit, then Display ads. Make one ad and copy the number after data-ad-slot. Only the number, not the whole code.')),
+    el('div', {}, enabledRow, help('Show ads', 'Switch this on after Google approves the site. Switch it off any time: ads stop within a few minutes. Keep "Auto ads" off in AdSense, or Google may put ads in places that spoil the games.')),
+    el('fieldset', { class: 'adm-fieldset' }, el('legend', { class: 'adm-label' }, 'Where ads show (game pages)'), sideRow, stripRow, phoneRow),
+    el('div', {}, europeRow, help('Europe', 'Google needs a consent message there first. In AdSense, open Privacy and messaging, make the European regulations message, and publish it. Then tick this box.')),
+    el('div', {}, field('Other ads.txt lines', extra), help('Other ads.txt lines', 'Optional. If a game provider such as GameMonetize gives you ads.txt lines, paste them here, one per line. Google\'s own line is added for you.')),
+    el('div', { class: 'adm-form-actions' }, el('button', { class: 'adm-btn adm-btn-primary', type: 'submit', disabled: off }, 'Save')),
+    result,
+  );
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const value: AdsSetting = {
+      enabled: enabled.checked,
+      client: client.value,
+      unit: unit.value,
+      europe: europe.checked,
+      spots: { side: side.checked, strip: strip.checked, phone: phone.checked },
+      extraTxt: extra.value,
+    };
     try {
-      showSaveResult(result, await apiPost('settings', { key: 'ads', value: { enabled: master.checked, slots } }));
+      const saved = await apiPost<{ value: AdsSetting; message: string }>('settings', { key: 'ads', value });
+      client.value = saved.value.client;
+      paint(saved.value);
+      showSaveResult(result, { message: 'Saved. The site follows within a few minutes.' });
+      void loadTxt();
     } catch (error) {
       showSaveResult(result, null, error);
     }
   });
-  let adsTxt = 'No ads.txt on the site yet (it comes with the GameMonetize lines, task T5.5).';
-  try {
-    const r = await fetch('/ads.txt');
-    const body = await r.text();
-    const text = r.ok ? body : '';
-    if (text.trim() && !text.trimStart().startsWith('<')) adsTxt = text;
-  } catch {
-    // keep the message
-  }
   target.replaceChildren(
-    el(
-      'section',
-      { class: 'adm-card adm-section' },
-      el('h2', { class: 'adm-card-title' }, 'Connect AdSense'),
-      el('p', { class: 'adm-hint' }, 'Earnings and RPM appear only after AdSense approves the site and the owner connects the AdSense API (a key saved as a Cloudflare secret). Until then this page shows no money numbers.'),
-    ),
-    el(
-      'section',
-      { class: 'adm-card adm-section' },
-      el('h2', { class: 'adm-card-title' }, 'Ad slots by country group'),
-      el('p', { class: 'adm-hint' }, owner ? 'Stored now and used by the ad code in Phase 11. Russia and Belarus get our own promos instead of Google ads (ADS-DATA §6).' : 'Only the Owner can change ad slots.'),
-      el('label', { class: 'adm-check' }, master, el('span', {}, 'Ads on (master switch)')),
-      el('div', { class: 'adm-table-wrap' }, table),
-      el('div', { class: 'adm-form-actions' }, save),
-      result,
-      el('p', { class: 'adm-hint' }, 'Placement A/B tests run from the Experiments screen, one at a time (ADS-DATA §7).'),
-    ),
-    el('section', { class: 'adm-card adm-section' }, el('h2', { class: 'adm-card-title' }, 'ads.txt'), el('pre', { class: 'adm-pre' }, adsTxt)),
+    el('section', { class: 'adm-card adm-section' }, form, off ? el('p', { class: 'adm-hint' }, 'Only the Owner can change this.') : ''),
+    el('section', { class: 'adm-card adm-section' }, el('h2', { class: 'adm-card-title' }, 'Your ads.txt file'), el('p', { class: 'adm-hint' }, 'Google reads this at playzoni.com/ads.txt.'), txt),
   );
 }

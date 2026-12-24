@@ -73,19 +73,22 @@ export const SETTINGS: Record<string, Spec> = {
   },
   ads: {
     role: 'owner',
-    label: 'Ad slots',
-    fallback: { enabled: false, slots: {} },
+    label: 'Ads',
+    fallback: { enabled: false, client: '', unit: '', europe: false, spots: { side: true, strip: true, phone: true }, extraTxt: '' },
     check: (v) => {
       if (!isObj(v)) return 'ads must be an object';
-      const slots: Record<string, Json> = {};
-      if (isObj(v.slots)) {
-        for (const [id, s] of Object.entries(v.slots)) {
-          if (!/^[A-Z][0-9]$/.test(id) || !isObj(s)) continue;
-          const groups = isObj(s.groups) ? Object.fromEntries(Object.entries(s.groups).filter(([g]) => /^[a-z-]{2,20}$/.test(g)).map(([g, on]) => [g, on === true])) : {};
-          slots[id] = { on: s.on === true, groups };
-        }
-      }
-      return { enabled: v.enabled === true, slots };
+      const client = (str(v.client, 60) ?? '').trim().replace(/^ca-/, '');
+      const unit = (str(v.unit, 40) ?? '').trim();
+      if (client && !/^pub-\d{16}$/.test(client)) return 'Publisher ID: it looks like pub- and then 16 numbers';
+      if (unit && !/^\d{6,20}$/.test(unit)) return 'Ad unit ID: only numbers, for example 1234567890';
+      const enabled = v.enabled === true;
+      if (enabled && !(client && unit)) return 'To switch ads on, fill in the Publisher ID and the Ad unit ID first';
+      const spots = isObj(v.spots) ? v.spots : {};
+      const lines = (typeof v.extraTxt === 'string' ? v.extraTxt : '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      if (lines.length > 500) return 'Other ads.txt lines: at most 500 lines';
+      const bad = lines.find((l) => !/^(#.*|[a-z0-9.-]+\.[a-z]{2,}\s*,\s*[^,\s]+\s*,\s*(DIRECT|RESELLER)(\s*,\s*[a-z0-9]+)?(\s*#.*)?)$/i.test(l));
+      if (bad) return `Other ads.txt lines: this line is not right: ${bad.slice(0, 80)}`;
+      return { enabled, client, unit, europe: v.europe === true, spots: { side: spots.side === true, strip: spots.strip === true, phone: spots.phone === true }, extraTxt: lines.join('\n') };
     },
   },
 };

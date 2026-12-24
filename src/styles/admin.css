@@ -1207,3 +1207,38 @@ body.adm {
     display: none;
   }
 }
+/* Small (i) help button: opens a short explanation under the field. */
+.adm-info summary {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--c-primary);
+  font: var(--t-label);
+  list-style: none;
+  cursor: pointer;
+}
+.adm-info summary::-webkit-details-marker {
+  display: none;
+}
+.adm-info summary::before {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+}
+.adm-info p {
+  margin: 0 0 var(--s-2);
+  color: var(--c-ink-2);
+  font: var(--t-small);
+}
+.adm-fieldset {
+  display: grid;
+  gap: var(--s-1);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}

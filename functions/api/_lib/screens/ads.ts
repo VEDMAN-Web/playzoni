@@ -17,7 +17,7 @@ export const buildAds: ScreenBuilder = async (db, r) => {
     { id: 'impressions', label: 'Impressions', value: has ? num(t.imp) : null, fmt: 'int' },
     { id: 'viewable', label: 'Viewable', value: has ? ratio(num(t.vw), num(t.imp)) : null, fmt: 'pct' },
     { id: 'clicks', label: 'Ad clicks', value: has ? num(t.cl) : null, fmt: 'int' },
-    { id: 'earnings', label: 'Earnings', value: earn, fmt: 'money', note: earn === null ? 'Connect AdSense to see real earnings' : 'From AdSense' },
+    { id: 'earnings', label: 'Earnings', value: earn, fmt: 'money', note: earn === null ? 'See your real earnings in your AdSense account' : 'From AdSense' },
     { id: 'rpm', label: 'RPM (per 1,000 page views)', value: earn !== null && site.pageViews ? (earn / site.pageViews) * 1000 : null, fmt: 'money' },
   ];
   const by = async (col: string, label: string): Promise<Table> => ({
@@ -40,7 +40,7 @@ export const buildAds: ScreenBuilder = async (db, r) => {
         r.to,
       )
     ).map((x) => ({ ...x, viewable: ratio(num(x.vw), num(x.imp)) })),
-    empty: 'No ads have run yet. Ads start after AdSense approval (Phase 11).',
+    empty: 'Not counted here yet. See views, clicks and earnings in your AdSense account.',
   });
   return { kpis, tables: [await by('slot', 'Slot'), await by('country', 'Country'), await by('device', 'Device')] };
 };

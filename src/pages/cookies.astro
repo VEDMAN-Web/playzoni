@@ -1,11 +1,44 @@
 ---
 import TextPage from '../components/TextPage.astro';
 
-// Placeholder until the owner supplies the final text (docs/QUESTIONS.md Q4). Hidden from Google until then.
+// The real list of cookies and storage in use. Update it when a tag is added or removed.
 const title = 'Cookie Policy | Playzoni';
 const description =
-  'Playzoni cookie information is being finalised. This page will explain which cookies and storage the site uses once the final text is ready.';
+  'The cookies and browser storage Playzoni uses: your saved games, our own visit counts, Google Analytics and Google ads, and how to turn them off.';
 ---
-<TextPage title={title} description={description} canonicalPath="/cookies" h1="Cookie Policy" noindex={true}>
-  <p>This page is being finalised.</p>
+<TextPage title={title} description={description} canonicalPath="/cookies" h1="Cookie Policy">
+  <p>Last updated: 24 December 2026.</p>
+  <p>
+    Cookies and browser storage are small pieces of data a website keeps in your browser. This page lists what Playzoni uses.
+  </p>
+
+  <h2>Needed for features you use</h2>
+  <p>
+    Your recently played games, favourites, play times and choices such as "Do not measure me" are kept in your browser's
+    storage. They stay on your device and are not sent to us as a list.
+  </p>
+
+  <h2>Counting visits</h2>
+  <p>
+    We keep a random number in your browser's storage to count visits. Google Analytics also sets cookies that start with
+    _ga. In Europe, the UK and Switzerland Google Analytics runs without cookies.
+  </p>
+
+  <h2>Ads</h2>
+  <p>
+    When ads are shown, Google and its partners can set cookies to limit how often you see the same ad, count ads and stop
+    fraud. We ask for ads that are not personalised.
+  </p>
+
+  <h2>Games</h2>
+  <p>Games come from other companies and can set their own cookies or storage inside the game frame.</p>
+
+  <h2>How to turn them off</h2>
+  <ul>
+    <li>Open the profile panel on the site and choose "Do not measure me" to stop our visit counts and Google Analytics.</li>
+    <li>Choose "Clear my history" in the same panel to remove your played games.</li>
+    <li>Delete or block cookies in your browser settings. The site still works.</li>
+    <li>Manage Google ads in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>.</li>
+  </ul>
+  <p>Read more in the <a href="/privacy">Privacy Policy</a>, or write to <a href="mailto:hello@playzoni.com">hello@playzoni.com</a>.</p>
 </TextPage>
