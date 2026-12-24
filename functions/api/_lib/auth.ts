@@ -1,9 +1,11 @@
 // Who is calling an admin API, and may they do this? (ADMIN §1, §2, §7)
-// Sign-in is Cloudflare Access (Google). The email comes from the verified Access token; the role comes from the
+// Sign-in is an ID and password (passwords.ts, owner 24 Dec 2026), or Cloudflare Access when an Access token is
+// present. The ID (or Access email) comes from the session or the verified token; the role comes from the
 // `team` table (or ADMIN_OWNER_EMAILS for the first owner). Every /api/admin/* function calls `guard` itself, so a
 // role check never depends on the middleware alone.
 
 import { verifyAccessJwt, type JwksFetcher } from './access';
+import { readCookie, sessionId } from './passwords';
 import { fail, sameOrigin } from './http';
 import type { Env, PagesContext } from './types';
 
@@ -44,14 +46,17 @@ export async function authenticate(request: Request, env: Env, fetchJwks?: JwksF
   let email = devEmail(env);
   if (!email) {
     const token = request.headers.get('cf-access-jwt-assertion');
-    if (!env.ACCESS_TEAM_DOMAIN || !env.ACCESS_AUD) return fail(503, 'Sign-in is not set up yet (Cloudflare Access).');
-    if (!token) return fail(401, 'Not signed in.');
-    const result = await verifyAccessJwt(token, { teamDomain: env.ACCESS_TEAM_DOMAIN, aud: env.ACCESS_AUD, fetchJwks });
-    if (!result.ok) return fail(401, `Sign-in check failed: ${result.reason}.`);
-    email = result.email;
+    if (token && env.ACCESS_TEAM_DOMAIN && env.ACCESS_AUD) {
+      const result = await verifyAccessJwt(token, { teamDomain: env.ACCESS_TEAM_DOMAIN, aud: env.ACCESS_AUD, fetchJwks });
+      if (!result.ok) return fail(401, `Sign-in check failed: ${result.reason}.`);
+      email = result.email;
+    } else {
+      email = await sessionId(env.DB, readCookie(request));
+      if (!email) return fail(401, 'Not signed in.');
+    }
   }
   const role = await roleFor(env, email);
-  if (!role) return fail(403, 'This email is not on the Playzoni team.');
+  if (!role) return fail(403, 'This ID is not on the Playzoni team.');
   return { email, role };
 }
 

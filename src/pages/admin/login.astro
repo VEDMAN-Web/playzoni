@@ -1,0 +1,106 @@
+---
+// Admin sign-in with ID and password (owner, 24 Dec 2026). Works on any computer or phone; many people can be signed
+// in at the same time. The session lasts 30 days on this browser (functions/api/_lib/passwords.ts).
+import '../../styles/admin.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="same-origin" />
+    <title>Sign in | Playzoni Admin</title>
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  </head>
+  <body class="adm login-page" data-pagefind-ignore="all">
+    <main class="login-card">
+      <p class="adm-brand login-brand"><img src="/icon.svg" width="32" height="32" alt="" /><span class="adm-brand-text">playzoni <b>admin</b></span></p>
+      <h1>Sign in</h1>
+      <form data-login novalidate>
+        <div class="adm-field">
+          <label for="login-id">ID</label>
+          <input id="login-id" name="id" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required />
+        </div>
+        <div class="adm-field">
+          <label for="login-pw">Password</label>
+          <input id="login-pw" name="password" type="password" autocomplete="current-password" required />
+        </div>
+        <p class="adm-error-text" role="alert" data-login-error hidden></p>
+        <button class="adm-btn adm-btn-primary login-btn" type="submit">Sign in</button>
+      </form>
+      <noscript><p class="adm-empty">The admin needs JavaScript. Please turn it on.</p></noscript>
+    </main>
+  </body>
+</html>
+
+<style>
+  .login-page {
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+    padding: var(--s-4);
+  }
+  .login-card {
+    width: 100%;
+    max-width: 380px;
+    padding: var(--s-6) var(--s-5);
+    border-radius: var(--r-card);
+    background: var(--c-surface);
+    box-shadow: var(--sh-tile);
+  }
+  .login-card form {
+    display: grid;
+    gap: var(--s-4);
+  }
+  .login-card h1 {
+    margin: var(--s-4) 0 var(--s-4);
+    font: var(--t-h2);
+  }
+  .login-brand {
+    margin: 0;
+  }
+  .login-btn {
+    width: 100%;
+  }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-login]');
+  const error = document.querySelector<HTMLElement>('[data-login-error]');
+  const next = (() => {
+    const n = new URLSearchParams(location.search).get('next') ?? '/admin';
+    return n.startsWith('/admin') && !n.startsWith('//') ? n : '/admin';
+  })();
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const button = form.querySelector('button');
+    const data = new FormData(form);
+    if (error) error.hidden = true;
+    if (button) button.disabled = true;
+    try {
+      const r = await fetch('/api/admin-login', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        credentials: 'same-origin',
+        body: JSON.stringify({ id: data.get('id'), password: data.get('password') }),
+      });
+      if (r.ok) {
+        location.replace(next);
+        return;
+      }
+      const body = (await r.json().catch(() => null)) as { error?: string } | null;
+      if (error) {
+        error.textContent = body?.error ?? 'Could not sign in. Try again.';
+        error.hidden = false;
+      }
+    } catch {
+      if (error) {
+        error.textContent = 'No connection. Check your internet and try again.';
+        error.hidden = false;
+      }
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
+</script>
