@@ -21,21 +21,40 @@ tags:
   - "crush-games"
   - "jewel-games"
   - "brain-training-games"
+developer: "SeadraemInc"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Candy Cascade free online at Playzoni. A puzzle game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free puzzle game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Swap sweets, make rockets and bombs and finish 100 levels in Candy Cascade, a free match-3 puzzle for phone and computer. No download."
+intro: "Candy Cascade is a match-3 puzzle with 100 levels, and each one has its own task. One level wants a certain colour, the next wants broken ice or smashed crates."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click a candy, then drag it toward its neighbour. No keyboard needed."
+  mobile: "Tap a candy and drag it toward its neighbour."
 featured: false
 popularity: 289
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How many levels does Candy Cascade have?"
+    a: "It has 100 levels, plus daily quests."
+  - q: "What helps when I run out of moves?"
+    a: "Three boosters are offered then: a hammer, a rocket and a shuffle."
 ---
 
 ## How to play Candy Cascade
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Swap two neighbouring candies to make a line of three or more. A swap only counts if it makes a match. The goal and the moves you have left are at the top of the screen, and you need to finish the goal before the moves run out.
 
+### Controls
+
+- **Computer:** Click a candy, then drag it toward its neighbour. No keyboard needed.
+- **Phone and tablet:** Tap a candy and drag it toward its neighbour.
+
+## Tips for Candy Cascade
+
+- Look for a match of four or five before you take a simple three.
+- Play near the bottom, because falling candies can make extra matches.
+- Swap two special candies with each other for the biggest effect.
+
+## Special candies and blockers
+
+Four in a row makes a rocket, a cross shape makes a bomb, and five in a row makes a rainbow candy that removes one whole colour. Ice holds a candy but it can still be matched. Crates never match, and locks open when you finish the goal for their colour.

@@ -18,21 +18,40 @@ tags:
   - "mind-games"
   - "addictive-games"
   - "desktop-games"
+developer: "Nas Games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Math Crosswords free online at Playzoni. A puzzle game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free puzzle game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Fill the grid so every sum is right in Math Crosswords. Plus, minus, times and divide, with a new puzzle every day. Free online."
+intro: "Math Crosswords is a crossword with sums. Numbers replace letters, and where two equations cross, one number has to be right for both."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Drag a number to a cell, or click the number and then the cell. Click a filled cell to take the number back."
+  mobile: "Drag a number to a cell, or tap the number and then the cell. Tap a filled cell to take the number back."
 featured: false
 popularity: 271
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Is it good for children?"
+    a: "Yes, the first levels are simple sums and it is good practice in mental maths."
+  - q: "Can a puzzle have two answers?"
+    a: "No, each level has one solution."
 ---
 
 ## How to play Math Crosswords
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drag numbers from the panel into the empty cells. When an equation is correct it turns green. Every puzzle has exactly one answer, so you never have to guess.
 
+### Controls
+
+- **Computer:** Drag a number to a cell, or click the number and then the cell. Click a filled cell to take the number back.
+- **Phone and tablet:** Drag a number to a cell, or tap the number and then the cell. Tap a filled cell to take the number back.
+
+## Tips for Math Crosswords
+
+- Start with equations that miss only one number.
+- Look at the numbers left in the panel, because every one has a place.
+- Use a division early, since fewer numbers fit it.
+
+## Something for every day
+
+A daily puzzle keeps your streak alive. There are also speed points, achievements, a leaderboard, and a light and a dark theme.

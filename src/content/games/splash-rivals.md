@@ -21,21 +21,40 @@ tags:
   - "teams-games"
   - "webgl-games"
   - "1-player-games"
+developer: "Emrecan45"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Splash Rivals free online at Playzoni. A shooting game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free shooting game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Paint the arena in your team's colour in Splash Rivals, a free 4 vs 4 online shooter where covered ground wins, not the kill count."
+intro: "Splash Rivals is a paint battle between two teams of four. The winner is the team with more floor in its colour when the time is up."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD to move, Space to jump, mouse to aim, left button to fire, right button for the second ability, F for the special and Left Shift to swim. A controller works too."
+  mobile: "Use the controls on the screen."
 featured: false
 popularity: 23
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do we win?"
+    a: "Cover more ground than the other team before the time ends."
+  - q: "Can I play with friends?"
+    a: "Yes, team up or open a private match for up to eight people."
 ---
 
 ## How to play Splash Rivals
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Shoot paint on the ground and keep moving. Swim through your own colour to refill your tank and heal. The other team's paint slows you down and hurts. Painting also charges a special ability, so the more you cover, the sooner you can use it.
 
+### Controls
+
+- **Computer:** WASD to move, Space to jump, mouse to aim, left button to fire, right button for the second ability, F for the special and Left Shift to swim. A controller works too.
+- **Phone and tablet:** Use the controls on the screen.
+
+## Tips for Splash Rivals
+
+- Paint empty corners that everyone runs past.
+- Swim to refill before your tank is empty.
+- Use the special when two or more rivals hold the same spot.
+
+## Teams and weapons
+
+There are seven weapons to choose from, and you can change your character and powers. Private matches work for up to eight players.

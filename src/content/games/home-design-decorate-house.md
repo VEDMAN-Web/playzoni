@@ -15,21 +15,40 @@ categories:
 tags:
   - "house-games"
   - "relaxing-games"
+developer: "Fun Games World"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Home Design: Decorate House free online at Playzoni. A match 3 game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free match 3 game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Solve match-3 puzzles and use what you earn to repair a mansion in Home Design: Decorate House. Free to play on phone and computer."
+intro: "Home Design: Decorate House has two halves. You solve match-3 levels, and what you win there pays for the work on a big old mansion."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Swap pieces with the mouse."
+  mobile: "Swap pieces with your finger."
 featured: false
 popularity: 316
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I get brushes?"
+    a: "Complete match-3 levels."
+  - q: "Do I have to decorate?"
+    a: "Yes, it is how the story of the house moves on, and it is the reward for the puzzles."
 ---
 
 ## How to play Home Design: Decorate House
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Finish a level to earn brushes. Spend the brushes to repair and decorate one part of the house at a time. When a room is ready, the next one opens.
 
+### Controls
+
+- **Computer:** Swap pieces with the mouse.
+- **Phone and tablet:** Swap pieces with your finger.
+
+## Tips for Home Design: Decorate House
+
+- Go for the goal of the level, not for the most matches.
+- Matches low on the board move more pieces.
+- Finish one room before you start on the next.
+
+## Rooms to renovate
+
+The list includes a library, a kitchen, a garden, a tennis court and a swimming pool.

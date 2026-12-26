@@ -17,21 +17,36 @@ tags:
   - "parkour-minecraft"
   - "2-player-platform"
   - "roblox-games"
+developer: "gameVgames"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Obby Rainbow Tower free online at Playzoni. An obby game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free obby game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Climb an icy tower past lava bars and snowstorms in Obby Rainbow Tower. Race your best time or a friend on one keyboard. Free."
+intro: "Obby Rainbow Tower goes only one way: up. The floors are icy, the platforms move, and a snowstorm can arrive in the middle of your jump."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Player 1: WASD to move, Shift to sprint and Space to jump, twice for a double jump. Player 2: arrow keys to move, K to sprint and L to jump, twice for a double jump."
+  mobile: "Use the buttons on the screen."
 featured: false
 popularity: 31
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Is there a two player mode?"
+    a: "Yes, two people can race up the tower side by side."
+  - q: "How do I double jump?"
+    a: "Press the jump key a second time in the air."
 ---
 
 ## How to play Obby Rainbow Tower
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Climb floor by floor and do not fall. Lava bars spin across the path and snowball portals push you off if you wait too long. When you know the way, run it again for a better time.
 
+### Controls
+
+- **Computer:** Player 1: WASD to move, Shift to sprint and Space to jump, twice for a double jump. Player 2: arrow keys to move, K to sprint and L to jump, twice for a double jump.
+- **Phone and tablet:** Use the buttons on the screen.
+
+## Tips for Obby Rainbow Tower
+
+- Stop sprinting on ice.
+- Keep the second jump for the landing, not for the start.
+- Watch a lava bar go round once before you run.

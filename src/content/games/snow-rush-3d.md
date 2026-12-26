@@ -20,21 +20,36 @@ tags:
   - "jumping-games"
   - "fast-paced-games"
   - "mountain-games"
+developer: "gameVgames"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Snow Rush 3D free online at Playzoni. A 3D game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free 3D game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Ride a sled down an icy track and dodge trees and snowmen in Snow Rush 3D. Play alone or with a friend on one keyboard. Free."
+intro: "Snow Rush 3D is a sled ride that never ends, unless you find a tree. The track gets faster the longer you last."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Player 1: A and D to move, W or Space to jump. Player 2: left and right arrows to move, up arrow to jump."
+  mobile: "Tap the left or right side to move and tap with two fingers to jump. Phones have the single-player mode only."
 featured: false
 popularity: 86
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Can two people play Snow Rush 3D?"
+    a: "Yes, on a computer with one keyboard."
+  - q: "How do I unlock sleds?"
+    a: "Collect gifts during your runs."
 ---
 
 ## How to play Snow Rush 3D
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Move left and right around the trees, snowmen and barriers, and jump when there is no way around. Collect gifts on the way, because they unlock new sleds. One crash ends the run.
 
+### Controls
+
+- **Computer:** Player 1: A and D to move, W or Space to jump. Player 2: left and right arrows to move, up arrow to jump.
+- **Phone and tablet:** Tap the left or right side to move and tap with two fingers to jump. Phones have the single-player mode only.
+
+## Tips for Snow Rush 3D
+
+- Stay near the middle, so both sides are open.
+- Look far ahead, because the speed grows.
+- Leave a gift if it pulls you toward a tree.

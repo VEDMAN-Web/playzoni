@@ -17,21 +17,40 @@ tags:
   - "fantasy-games"
   - "2d-games"
   - "borwser-games"
+developer: "Boris_borr"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Solitaire Emperor - Secrets of Fate free online at Playzoni. A card game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free card game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Clear tarot-style cards in long chains and earn coins in Solitaire Emperor: Secrets of Fate. A free solitaire adventure in your browser."
+intro: "Solitaire Emperor is solitaire with a tarot look. The aim is always the same, clear every card, but each level has a new layout and new tricks."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click a card to take it."
+  mobile: "Tap a card to take it."
 featured: false
 popularity: 149
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What does a gold card do?"
+    a: "It can be played at any time, and your chain does not break."
+  - q: "What if there are no moves?"
+    a: "Draw from the deck or use a gold card."
 ---
 
 ## How to play Solitaire Emperor - Secrets of Fate
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Take cards from the field one rank after another, from the ace down through the king and queen to the low numbers. Several cards in a row make a chain, and chains pay coins. When nothing fits, take a new card from the deck or use a gold card, which keeps the chain alive.
 
+### Controls
+
+- **Computer:** Click a card to take it.
+- **Phone and tablet:** Tap a card to take it.
+
+## Tips for Solitaire Emperor - Secrets of Fate
+
+- Before you draw, check the whole field once more.
+- Keep a gold card for a long chain.
+- Choose cards that uncover others.
+
+## How coins work
+
+Cards left in your deck at the end of a level become coins, and long chains add more. So a quick, careful win pays best.

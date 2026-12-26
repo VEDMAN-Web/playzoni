@@ -18,12 +18,12 @@ Most of these games share one screen and one keyboard, so each player needs a cl
 
 ## Top 2 player games to start with
 
-- Shape Transform Race: two racers, one track, and shapes that change the rules.
-- Stick Fight Arena: a quick fight where each player has their own controls.
-- Bug War: a battle between two sides with fast, colourful units.
-- LetterHold: a word game for two, where speed and spelling both matter.
-- Truck Slam: a head-to-head game with heavy trucks and big crashes.
-- Basket Sport Stars: take turns scoring points in a short basketball match.
+- [Shape Transform Race](/game/shape-transform-race): change into a car, a boat or a plane before your friend does.
+- [Stick Fight Arena](/game/stick-fight-arena): a quick fight where each player has their own controls.
+- [Bug War](/game/bug-war): fight bugs together on one keyboard.
+- [LetterHold](/game/letterhold): a word board game you can play on one screen or online.
+- [Truck Slam](/game/truck-slam): a head-to-head game with heavy trucks and big crashes.
+- [Basket Sport Stars](/game/basket-sport-stars): 90-second basketball matches on one keyboard.
 
 ## Types of 2 player games
 

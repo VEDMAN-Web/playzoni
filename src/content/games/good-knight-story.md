@@ -16,19 +16,34 @@ tags:
   - "challenging-games"
   - "survival-horror"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Good Knight Story free online at Playzoni. An adventure game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free adventure game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Match symbols, beat monsters and find out what happened last night in Good Knight Story. A free puzzle adventure with 100+ levels."
+intro: "Good Knight Story begins with a knight who wakes up in a dungeon with a headache and no memory. Getting out means solving puzzles, fighting monsters and listening to some bad jokes."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Use the mouse to connect matching symbols."
+  mobile: "Drag your finger over matching symbols."
 featured: false
 popularity: 2321
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How many levels are there?"
+    a: "More than 100, with boss battles in between."
+  - q: "Is it a puzzle or an adventure?"
+    a: "Both. The puzzles are the fights, and the story moves on as you win them."
 ---
 
 ## How to play Good Knight Story
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Connect matching symbols on the board to complete the task shown in the top right corner. Finish the task and the level is done. Weapons and the knight himself can be upgraded, which helps with the bosses.
+
+### Controls
+
+- **Computer:** Use the mouse to connect matching symbols.
+- **Phone and tablet:** Drag your finger over matching symbols.
+
+## Tips for Good Knight Story
+
+- Read the task in the corner first, because it changes every level.
+- Look for longer chains before you take a short one.
+- Pick up the daily gift before a boss fight.

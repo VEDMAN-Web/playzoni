@@ -18,21 +18,36 @@ tags:
   - "creativity-games"
   - "customization-games"
   - "doll-games"
+developer: "Bravestars"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Lisa's World: Paper Doll Story free online at Playzoni. A dress up game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free dress up game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Dress Lisa for school, the beach and holidays, then write her diary in Lisa's World: Paper Doll Story. A free dress-up game online."
+intro: "Lisa's World is a paper doll game with a diary. Every day has a new occasion, and you choose what Lisa wears and what she writes about it."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Use the mouse to choose and place items."
+  mobile: "Use your finger to choose and place items."
 featured: false
 popularity: 1844
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What can I change?"
+    a: "Clothes, accessories, hair, eye colour, skin tone and makeup."
+  - q: "What is the diary for?"
+    a: "It keeps the story of each day, next to the outfit you made."
 ---
 
 ## How to play Lisa's World: Paper Doll Story
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Look at the plan for the day, such as school, a trip to the beach or a holiday. Choose clothes that fit, then change the hair, eyes, skin tone and makeup if you like. At the end, add a page to the diary.
 
+### Controls
+
+- **Computer:** Use the mouse to choose and place items.
+- **Phone and tablet:** Use your finger to choose and place items.
+
+## Tips for Lisa's World: Paper Doll Story
+
+- Choose shoes and accessories after the main outfit.
+- Use the diary to remember looks you liked.
+- Try a colour you would normally skip.

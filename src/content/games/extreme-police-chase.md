@@ -29,20 +29,40 @@ tags:
   - "speed-games"
   - "traffic-games"
   - "webgl-games"
+developer: "AxesInMotion"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Extreme Police Chase free online at Playzoni. An arcade game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free arcade game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Chase suspects through heavy traffic, upgrade your police car and climb the league in Extreme Police Chase. A free 3D driving game online."
+intro: "Extreme Police Chase puts you in the police car. The target is ahead, the highway is full, and every second you lose behind a truck helps them get away."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD or the arrow keys to accelerate, brake and steer."
+  mobile: "Use the steering buttons on the screen."
 featured: false
 popularity: 2125
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I get better cars?"
+    a: "Finish chases, build up your garage and unlock them there."
+  - q: "Which mode should I start with?"
+    a: "Race Mode. It teaches you the traffic before the league begins."
 ---
 
 ## How to play Extreme Police Chase
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drive as fast as you can without losing sight of the target. Look for gaps, overtake and stay out of the way of oncoming cars. Finished chases pay for a bigger garage, better parts and new cars, and you will need them, because later targets are faster.
+
+### Controls
+
+- **Computer:** WASD or the arrow keys to accelerate, brake and steer.
+- **Phone and tablet:** Use the steering buttons on the screen.
+
+## Tips for Extreme Police Chase
+
+- Look two cars ahead, not at your own bumper.
+- Upgrade speed first, since a target you cannot see is a target you lose.
+- Brake a little before a tight gap instead of hitting it.
+
+## Three modes
+
+Race Mode is a straight chase through traffic. League Mode lets you climb a table of police drivers. Elite Mode has the fastest pursuits and is best kept for an upgraded car.

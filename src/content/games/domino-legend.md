@@ -12,21 +12,36 @@ categories:
   - "board-games"
 tags:
   - "domino-games"
+developer: "Inlogic Software s.r.o."
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Domino Legend free online at Playzoni. A board game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free board game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Play Block or Draw dominoes in your browser. In Domino Legend the first player to reach 100 points wins. Free, no download needed."
+intro: "Domino Legend is the classic tile game with its two best-known versions, Block and Draw. Rounds are quick and the first to 100 points takes the match."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click a tile to play it."
+  mobile: "Tap a tile to play it."
 featured: false
 popularity: 74
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What is the difference between Block and Draw?"
+    a: "In Draw you take extra tiles when you cannot move. In Block you have to pass."
+  - q: "How many points do I need?"
+    a: "The first player with 100 points wins."
 ---
 
 ## How to play Domino Legend
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Each player gets 7 tiles. The highest double starts, and if nobody has a double, the highest tile does. Match the ends of the line with your tiles. A round ends when someone has no tiles left or when nobody can move.
 
+### Controls
+
+- **Computer:** Click a tile to play it.
+- **Phone and tablet:** Tap a tile to play it.
+
+## Tips for Domino Legend
+
+- Play your heavy tiles early, so they do not cost you when the round ends.
+- Get rid of doubles while you can, because they fit in fewer places.
+- Remember which numbers the other player could not answer.

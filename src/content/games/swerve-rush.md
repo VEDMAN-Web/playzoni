@@ -25,20 +25,40 @@ tags:
   - "vehicles-games"
   - "webgl-games"
   - "ai-games"
+developer: "SolidScripting"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Swerve Rush free online at Playzoni. A racing game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free racing game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Pass traffic by inches, build combos and use nitro for double points in Swerve Rush. A free highway racing game with 14 cars."
+intro: "Swerve Rush pays you for being too close. Every car you pass by a hair gives points, fills your nitro and makes the combo longer."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "A and D or left and right to steer, W to accelerate, S to brake and Shift or Space for nitro."
+  mobile: "Steer with your left thumb, the buttons or by tilting the phone. The car accelerates by itself."
 featured: false
 popularity: 2123
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What is a near miss?"
+    a: "Passing another car very closely without touching it."
+  - q: "What does nitro do?"
+    a: "It makes you faster and doubles all points while it is on."
 ---
 
 ## How to play Swerve Rush
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drive on an endless highway and look for near misses. Several in a row multiply the score. Nitro doubles all points while it lasts, so use it in the middle of a combo. One crash and the run is over, but the money is yours to keep.
+
+### Controls
+
+- **Computer:** A and D or left and right to steer, W to accelerate, S to brake and Shift or Space for nitro.
+- **Phone and tablet:** Steer with your left thumb, the buttons or by tilting the phone. The car accelerates by itself.
+
+## Tips for Swerve Rush
+
+- Start the nitro when the combo is already running.
+- Two safe near misses are better than one crazy one.
+- Upgrade the handling before the engine.
+
+## The garage
+
+There are 14 cars, from a hot hatch to a hypercar, with upgrades for the engine, the nitro, the handling and the brakes. Daily and weekly challenges give you a reason to come back.

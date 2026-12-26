@@ -14,21 +14,40 @@ tags:
   - "1-player-games"
   - "2d-games"
   - "casual-games"
+developer: "Nabber"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Putt Party free online at Playzoni. A sports game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free sports game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Bank your shots, use portals and earn three stars per hole in Putt Party, a calm mini-golf puzzle with a retro look. Play it free."
+intro: "Putt Party is mini-golf that feels like a puzzle book. The colours look like an old poster, and every hole asks one question: where does the first bounce go?"
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Drag back with the mouse and release."
+  mobile: "Drag back with your finger and release."
 featured: false
 popularity: 2049
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I get three stars?"
+    a: "Reach the cup in as few strokes as you can."
+  - q: "Can I undo a bad shot?"
+    a: "Yes, with the Ball Back tool."
 ---
 
 ## How to play Putt Party
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Pull back behind the ball, then release. Pull further for a harder hit. Walls send the ball back, water and sand get in the way, and boosters and portals change the plan completely. Fewer strokes mean more stars, up to three on each hole.
 
+### Controls
+
+- **Computer:** Drag back with the mouse and release.
+- **Phone and tablet:** Drag back with your finger and release.
+
+## Tips for Putt Party
+
+- Find the portal exit before you use the portal.
+- Aim for a wall when there is no straight line to the cup.
+- Save Ball Back for a shot that ruins the hole.
+
+## Two helpers
+
+Ball Back takes back your last shot. Aim Line shows more of the path before you putt.

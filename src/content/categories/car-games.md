@@ -16,12 +16,12 @@ Car games vary a lot. Some are fast arcade races with boosts, tight corners and 
 
 ## Top car games to start with
 
-- Buggy Simulator Sandbox 3D: drive a buggy over open ground and try the sandbox tools.
-- Smash & Speed: a fast car game where speed and smashing both matter.
-- Street Race Master: race through city streets with quick turns and rivals.
-- Crash Test Simulator 3D: test how a car behaves when things go wrong.
-- Race On Cars in Moscow: a city race with traffic and tight corners.
-- BMG Crash Test: a crash game with simple controls and big impacts.
+- [Buggy Simulator Sandbox 3D](/game/buggy-simulator-sandbox-3d): drive a buggy over open ground and try the sandbox tools.
+- [Nitro Kick](/game/nitro-kick): football with rocket cars, on walls and in the air.
+- [Street Race Master](/game/street-race-master): three tracks in snow, on a highway and in the desert.
+- [Crash Test Simulator 3D](/game/crash-test-simulator-3d): test how a car behaves when things go wrong.
+- [Race On Cars in Moscow](/game/race-on-cars-in-moscow): heavy traffic, parking missions and tuning.
+- [BMG Crash Test](/game/bmg-crash-test): a crash game with simple controls and big impacts.
 
 ## Types of car games
 

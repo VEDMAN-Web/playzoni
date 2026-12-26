@@ -20,20 +20,40 @@ tags:
   - "speed-games"
   - "car-tuning-games"
   - "realistic-car"
+developer: "Cynor Studios"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Street Race Master free online at Playzoni. A racing game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free racing game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Choose from more than 10 cars and win on snow, highway and desert tracks in Street Race Master. A free 3D racing game online."
+intro: "Street Race Master has three tracks, and each one drives differently. You start on an easy winter circuit and work your way to a desert canyon."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "W or up to accelerate, S or down to brake, A and D or left and right to steer and Space for nitro."
+  mobile: "Use the buttons on the screen."
 featured: false
 popularity: 2299
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How many cars are there?"
+    a: "More than 10."
+  - q: "Is there multiplayer?"
+    a: "Not yet. For now you play the career mode."
 ---
 
 ## How to play Street Race Master
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Pick a car, stay on the road and keep your speed up. Crashes cost more time than careful corners. Finish a level to open the next one, and try to get onto the leaderboard with the top 11 players.
+
+### Controls
+
+- **Computer:** W or up to accelerate, S or down to brake, A and D or left and right to steer and Space for nitro.
+- **Phone and tablet:** Use the buttons on the screen.
+
+## Tips for Street Race Master
+
+- Save nitro for straight parts.
+- Brake before the corner, not in it.
+- Learn the winter track first, because it has no sharp turns.
+
+## The three tracks
+
+Frostline Circuit is a flat winter track. Aerobeam Speedway is a fast highway through hills in daylight. Desert Canyon Rush takes you through the desert.

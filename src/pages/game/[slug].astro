@@ -60,6 +60,13 @@ const related = relatedGames(entry, games, 48);
 const toItem = (g: (typeof games)[number]): GridItem => ({ kind: 'game', title: g.data.title, slug: g.data.slug, ...previewFields(g.data) });
 const tiles = related.map(toItem);
 
+// "Games like this" in the text: the next four games of the same category in A to Z order, so every game gets links
+// from the text of other games and not only the popular ones.
+const sameCategory = games.filter((g) => g.data.categories.includes(d.categories[0])).sort((a, b) => a.data.slug.localeCompare(b.data.slug));
+const at = sameCategory.findIndex((g) => g.data.slug === slug);
+const alike = [...sameCategory.slice(at + 1), ...sameCategory.slice(0, at), ...related.filter((g) => !sameCategory.includes(g))].slice(0, 4);
+const firstSentence = (text: string): string => text.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? text;
+
 const { Content } = await render(entry);
 const isoDate = (date: Date): string => date.toISOString().slice(0, 10);
 const title = buildGameTitle(d.title);
@@ -181,6 +188,16 @@ const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
 
       <section class="about" aria-label="About this game">
         <Content />
+        <h2>Games like {d.title}</h2>
+        <ul>
+          {alike.map((g) => {
+            // The sentence often names the game already: then the name in the sentence is the link.
+            const text = firstSentence(g.data.intro);
+            const i = text.indexOf(g.data.title);
+            const link = <a href={`/game/${g.data.slug}`}>{g.data.title}</a>;
+            return i < 0 ? <li>{link}: {text}</li> : <li>{text.slice(0, i)}{link}{text.slice(i + g.data.title.length)}</li>;
+          })}
+        </ul>
       </section>
 
       {d.faq.length > 0 && (
@@ -373,6 +390,14 @@ const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
   .about :global(h3) {
     margin: var(--s-3) 0 var(--s-1);
     font: var(--t-h3);
+  }
+  .about :global(ul) {
+    margin: 0;
+    padding-left: var(--s-5);
+    list-style: disc;
+  }
+  .about :global(li) {
+    margin-bottom: var(--s-1);
   }
   .about :global(p),
   .about :global(li) {

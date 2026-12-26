@@ -27,7 +27,7 @@ controls:
   mobile: "Shown on the first screen of the game."
 featured: false
 popularity: 2335
-status: "published"
+status: "draft"
 quick: true
 faq: []
 ---

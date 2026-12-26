@@ -14,21 +14,42 @@ tags:
   - "1-player-games"
   - "castle-games"
   - "defense-games"
+developer: "Max Tsyg"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Fortress Clash free online at Playzoni. A strategy game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free strategy game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Build a rolling fort, put archers on it and knock the enemy king off his cart in Fortress Clash. A free stickman strategy game online."
+intro: "Fortress Clash is a building game that ends in a battle. You put together a fort on wheels, fill it with stickman fighters and find out if it was a good idea."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click to choose, place and press Battle. No keyboard needed."
+  mobile: "Tap to choose, place and press Battle."
 featured: false
 popularity: 102
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I win?"
+    a: "Defeat the enemy king. The rest of the fort does not have to fall."
+  - q: "Do I aim myself?"
+    a: "No, your units shoot on their own. Your job is the building."
 ---
 
 ## How to play Fortress Clash
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Choose blocks and units from the tray at the bottom and place them on the grid. Press Battle when you are ready, and your army fires by itself. You win when the enemy king falls off his cart, gets buried or is hit through the walls.
 
+Each win pays coins and lets you choose a bonus.
+
+### Controls
+
+- **Computer:** Click to choose, place and press Battle. No keyboard needed.
+- **Phone and tablet:** Tap to choose, place and press Battle.
+
+## Tips for Fortress Clash
+
+- Protect your own king with blocks on the side that faces the enemy.
+- Put archers high, so they can shoot over the wall.
+- Look at how you lost before you rebuild.
+
+## Weapons to unlock
+
+In the Upgrade screen coins level up your units and open new weapons: a cannon, a crossbow, a laser and a grenade.

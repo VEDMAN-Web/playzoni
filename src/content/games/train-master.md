@@ -15,21 +15,36 @@ tags:
   - "iphone-games"
   - "android-games"
   - "borwser-games"
+developer: "Playnoob"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Train Master free online at Playzoni. A driving game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free driving game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Hold to drive, let go to stop and pick up passengers without an accident in Train Master. A free one-button train game online."
+intro: "Train Master has one button and a lot of railway crossings. Hold to go, let go to stop, and please do not hit the cars."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Hold the mouse button to drive and release to stop."
+  mobile: "Hold the screen to drive and release to stop."
 featured: false
 popularity: 2
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I lose?"
+    a: "By hitting a car or a person."
+  - q: "What can I upgrade?"
+    a: "The speed of the train and how many passengers fit in."
 ---
 
 ## How to play Train Master
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drive from stop to stop, let passengers on and bring them where they want to go. Roads cross the tracks, so you have to wait for a gap. Coins pay for a faster train with more room.
 
+### Controls
+
+- **Computer:** Hold the mouse button to drive and release to stop.
+- **Phone and tablet:** Hold the screen to drive and release to stop.
+
+## Tips for Train Master
+
+- Stop before the crossing, not on it.
+- A full train pays better, so upgrade the capacity.
+- Watch two or three cars go by to learn the rhythm.

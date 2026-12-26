@@ -15,21 +15,36 @@ categories:
   - "adventure-games"
 tags:
   - "1-player-games"
+developer: "gameVgames"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Escape School Duel free online at Playzoni. A platform game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free platform game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Sneak past teachers, dodge traps and get out of school first in Escape School Duel. Play alone against the clock or with a friend. Free."
+intro: "Escape School Duel starts when class does, and you want out. The halls are full of traps, the principal is on patrol, and the clock is running."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Player 1: WASD to move, Space to jump and Left Shift to run. Player 2: arrow keys to move, L to jump and K to run."
+  mobile: "Use the joystick and buttons on the screen."
 featured: false
 popularity: 281
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Can two people race each other?"
+    a: "Yes, both players run through the school at the same time on one screen."
+  - q: "What are tickets and money for?"
+    a: "They buy skins, and money can also buy a pet."
 ---
 
 ## How to play Escape School Duel
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Run through the school, avoid the staff and find the fastest way out. Double jumps get you over danger zones. Bosses block some places, like the coach in the gym. When you are out, there are mini-games in the yard.
 
+### Controls
+
+- **Computer:** Player 1: WASD to move, Space to jump and Left Shift to run. Player 2: arrow keys to move, L to jump and K to run.
+- **Phone and tablet:** Use the joystick and buttons on the screen.
+
+## Tips for Escape School Duel
+
+- Learn where the traps are on the first run and go for speed on the second.
+- Press jump twice to fix a jump that looks too short.
+- Pick a longer hallway if a teacher stands in the short one.

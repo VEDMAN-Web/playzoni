@@ -15,21 +15,36 @@ categories:
 tags:
   - "color-matching-games"
   - "amazing-games"
+developer: "Bravestars"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Flow Blast Shooter free online at Playzoni. A bubble shooter game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free bubble shooter game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Match colours on a moving track and fire at the right moment in Flow Blast Shooter. A free puzzle shooter that gets faster as you go."
+intro: "Flow Blast Shooter is half puzzle, half timing game. Coloured blocks move along a closed track, and you place shooters with the right colour and number to clear them."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Use the mouse to aim, place and fire."
+  mobile: "Tap to aim, place and fire."
 featured: false
 popularity: 57
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What do the numbers on the characters mean?"
+    a: "They belong to each shooter unit, which clears or fills blocks of its own colour."
+  - q: "Are there boss fights?"
+    a: "No, the game is a long series of levels that get harder."
 ---
 
 ## How to play Flow Blast Shooter
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Each shooter is a coloured character with a number on it. Place it where its colour will pass, then fire at the right moment. New patterns, faster tracks and harder colour mixes arrive as the levels go on.
 
+### Controls
+
+- **Computer:** Use the mouse to aim, place and fire.
+- **Phone and tablet:** Tap to aim, place and fire.
+
+## Tips for Flow Blast Shooter
+
+- Watch one full round of the track before you place anything.
+- Use the big numbers on the long rows of one colour.
+- Save your coins for boosters on the levels with many colours.

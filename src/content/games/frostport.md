@@ -28,20 +28,36 @@ tags:
   - "stunt-games"
   - "vehicles-games"
   - "webgl-games"
+developer: "Insidious Gamers"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Frostport free online at Playzoni. An action game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free action game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Snowboard, ride snowmobiles and save a harbour town from a mining company in Frostport. A free open-world winter adventure in your browser."
+intro: "Frostport is an open-world winter story. Kai Holm comes home to a harbour town below a ski mountain and finds a mining company blasting the slopes and buying up the houses."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD or the arrow keys to move, Shift to run or tuck, Space to jump, E to talk and use vehicles, B for the snowboard, X for the ice axe, C to call your vehicle and M for the map."
+  mobile: "Use the floating joystick to move and drag to look around. The other actions have buttons."
 featured: false
 popularity: 2330
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How long is the story?"
+    a: "There are 21 missions, plus many side jobs."
+  - q: "Is Frostport violent?"
+    a: "It has a cartoon style without blood, and characters who are knocked down just stay down."
 ---
 
 ## How to play Frostport
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Follow 21 story missions, or leave them for later and explore. Between missions there are snow races, ski-patrol rescues, a slalom and jobs for the villagers. Tricks on the slopes earn cash, and the businesses you own keep earning while you are away.
+
+### Controls
+
+- **Computer:** WASD or the arrow keys to move, Shift to run or tuck, Space to jump, E to talk and use vehicles, B for the snowboard, X for the ice axe, C to call your vehicle and M for the map.
+- **Phone and tablet:** Use the floating joystick to move and drag to look around. The other actions have buttons.
+
+## Tips for Frostport
+
+- Look for the slope with the Fresh Powder bonus: your first run there pays double.
+- Press R when a vehicle is stuck.
+- Search the mountain for hidden cash.

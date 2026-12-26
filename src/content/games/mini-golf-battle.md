@@ -12,21 +12,36 @@ categories:
   - "sports-games"
 tags:
   - "casual-games"
+developer: "Drivix Games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Mini Golf Battle free online at Playzoni. A sports game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free sports game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Putt around walls, ramps and slopes in as few strokes as you can in Mini Golf Battle. A free mini golf game for phone and computer."
+intro: "Mini Golf Battle keeps the good part of golf, the last few metres. Then it adds slopes, corners and things in the way."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Drag with the mouse and release."
+  mobile: "Drag with your finger and release."
 featured: false
 popularity: 1917
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I hit harder?"
+    a: "Drag further back before you let go."
+  - q: "What is a good score?"
+    a: "The fewer strokes you need, the better."
 ---
 
 ## How to play Mini Golf Battle
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drag back from the ball to set the direction and the strength, then let go. A longer drag is a harder hit. Use the walls to bounce around corners, and try to need fewer strokes each time.
 
+### Controls
+
+- **Computer:** Drag with the mouse and release.
+- **Phone and tablet:** Drag with your finger and release.
+
+## Tips for Mini Golf Battle
+
+- On a downhill slope, half the power is usually enough.
+- Plan the bounce before you think about the hole.
+- Two soft strokes are often better than one wild one.

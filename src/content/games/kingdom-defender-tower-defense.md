@@ -20,21 +20,36 @@ tags:
   - "combat-games"
   - "exciting-games"
   - "horde-survival-games"
+developer: "Ermac Alex"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Kingdom Defender - Tower Defense free online at Playzoni. A strategy game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free strategy game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Place towers, freeze enemies and call for help against orcs and trolls in Kingdom Defender, a free tower defence game for phone and PC."
+intro: "Kingdom Defender is a tower defence game where you also fight yourself, with special powers. Orcs, trolls and undead come through forests, mountains and deserts."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click a building spot to place a tower and click a power to use it."
+  mobile: "Tap a building spot to place a tower and tap a power to use it."
 featured: false
 popularity: 212
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What special powers are there?"
+    a: "Fire on the ground, a freeze and reinforcements."
+  - q: "Where can I read about the towers?"
+    a: "The game has its own encyclopedia with every tower and power."
 ---
 
 ## How to play Kingdom Defender - Tower Defense
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Put towers along the road before the wave arrives. When it gets tight, use a power: burn the ground, freeze a group or call in extra soldiers. Each region has different enemies, so one plan does not work everywhere.
 
+### Controls
+
+- **Computer:** Click a building spot to place a tower and click a power to use it.
+- **Phone and tablet:** Tap a building spot to place a tower and tap a power to use it.
+
+## Tips for Kingdom Defender - Tower Defense
+
+- Build near a bend in the road, so a tower can shoot for longer.
+- Use freeze when enemies are inside the range of several towers.
+- Open the encyclopedia to compare towers before you upgrade.

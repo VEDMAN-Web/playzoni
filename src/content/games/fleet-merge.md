@@ -24,21 +24,40 @@ tags:
   - "space-shooter"
   - "tactical-games"
   - "webgl-games"
+developer: "sublevelgames"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Fleet Merge free online at Playzoni. A puzzle game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free puzzle game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Buy ships, merge them and place them well in Fleet Merge, a free space strategy game with bosses, heroes and three extra battle modes."
+intro: "Fleet Merge is a strategy game where your dock is also your battle line. Ships fight from the exact place where you put them, so the layout matters as much as the strength."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click a ship type to buy it, drag ships to merge or move them, and press FIGHT."
+  mobile: "Tap a ship type to buy it, drag ships to merge or move them, and tap during a battle to change the speed."
 featured: false
 popularity: 221
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Do I control the battle?"
+    a: "No. You buy, merge and place the ships, and the fight plays out on its own."
+  - q: "How do I merge ships?"
+    a: "Drag one ship onto another of the same type and the same level."
 ---
 
 ## How to play Fleet Merge
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Buy Line ships, Artillery and Lancers, then drag two ships of the same type and level together to make a stronger one. Look at the enemy on the radar, move your ships around and press FIGHT. The battle then runs by itself.
 
+### Controls
+
+- **Computer:** Click a ship type to buy it, drag ships to merge or move them, and press FIGHT.
+- **Phone and tablet:** Tap a ship type to buy it, drag ships to merge or move them, and tap during a battle to change the speed.
+
+## Tips for Fleet Merge
+
+- Line ships beat Lancers, Lancers beat Artillery and Artillery beats Line ships.
+- The top row of the dock is the front line, so keep Artillery at the back.
+- Check the radar before every fight, even when the last layout worked.
+
+## The Star Map
+
+Each sector has up to three stars to earn and ends with a boss or a giant Ark. Heroes such as Nova, Valkyrie and Aegis join your fleet, and Defense, Cargo Raid and Fleet Clash offer something different from the main map.

@@ -14,21 +14,36 @@ tags:
   - "2-player-dice"
   - "casual-games"
   - "1-player-games"
+developer: "Inlogic Software s.r.o."
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Ludo World free online at Playzoni. A board game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free board game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Roll the dice, race your tokens home and send rivals back to start in Ludo World. Classic and quick modes, free in your browser."
+intro: "Ludo World is the board game many of us grew up with. Roll, move, and enjoy the moment when you land on someone else's token."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click the dice to roll and click a token to move it."
+  mobile: "Tap the dice to roll and tap a token to move it."
 featured: false
 popularity: 167
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What is the difference between the modes?"
+    a: "Classic is the full game and Quick is a shorter version."
+  - q: "What are sub-quests?"
+    a: "Small extra tasks that give rewards while you play."
 ---
 
 ## How to play Ludo World
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Bring all your tokens from the start to the centre. The dice decide how far you move, and you decide which token goes. Land on a rival and that token goes back to the beginning.
 
+### Controls
+
+- **Computer:** Click the dice to roll and click a token to move it.
+- **Phone and tablet:** Tap the dice to roll and tap a token to move it.
+
+## Tips for Ludo World
+
+- Bring a second token out early, so you have a choice on each roll.
+- Do not leave a token right in front of a rival.
+- Choose quick mode when you only have a few minutes.
