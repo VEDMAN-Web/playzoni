@@ -25,20 +25,40 @@ tags:
   - "webgl-games"
   - "action-adventure"
   - "addictive-games"
+developer: "Negoda Ivan"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Stick Fight Arena free online at Playzoni. An action game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free action game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Chain combos, block and win two rounds in Stick Fight Arena. 12 stickman fighters, a tower and a mode for two on one keyboard. Free."
+intro: "Stick Fight Arena is a 2D fighting game with 12 stickman fighters. Each one has a weapon and two special moves, so it is worth trying them all."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "A and D to move, W to jump, hold S to block, J to attack, S and J for an uppercut, K for a special move and K while you are hit to break a combo."
+  mobile: "Use the pad and the buttons on the screen."
 featured: false
 popularity: 2171
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Can two people play on one keyboard?"
+    a: "Yes. Player 1 uses WASD with F and G, and player 2 uses IJKL."
+  - q: "What is a breaker?"
+    a: "A move that interrupts the combo you are being hit with."
 ---
 
 ## How to play Stick Fight Arena
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+The first fighter to take two rounds wins. A round ends with a knockout, or with the timer, and then the fighter with more health wins. Attacks and blocks both use stamina, and an empty bar leaves you tired and open.
+
+### Controls
+
+- **Computer:** A and D to move, W to jump, hold S to block, J to attack, S and J for an uppercut, K for a special move and K while you are hit to break a combo.
+- **Phone and tablet:** Use the pad and the buttons on the screen.
+
+## Tips for Stick Fight Arena
+
+- Press attack again at the right moment to continue a combo.
+- Do not hold the block all the time, because it empties your stamina.
+- Keep the breaker for the longest combos.
+
+## Modes
+
+Fight the computer, climb a ladder of 12 opponents, play tag battles two against two, or try Mod Fight, where every round has a random effect.

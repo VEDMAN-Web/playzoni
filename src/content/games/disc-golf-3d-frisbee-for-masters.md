@@ -24,20 +24,34 @@ tags:
   - "iphone-games"
   - "webgl-games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Disc Golf 3D - Frisbee for Masters free online at Playzoni. A sports game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free sports game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Throw the disc through parks, forests and past lakes and land it in the basket in Disc Golf 3D. Two throwing modes, free in your browser."
+intro: "Disc Golf 3D is golf with a frisbee: reach the basket in as few throws as possible. The weather changes, drones hang in the air and squirrels run across the course."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "A and D aim, W and S choose the curve, Q changes the throw type, drag the slider for power and press Space at the right moment to release."
+  mobile: "Drag to aim and tap to release, or swipe upward in Swipe Mode."
 featured: false
 popularity: 2067
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What are the two modes?"
+    a: "Classic Mode, where you set each part of the throw, and Swipe Mode, where you draw it."
+  - q: "Can I unlock things?"
+    a: "Yes, there are discs, bags and funny outfits."
 ---
 
 ## How to play Disc Golf 3D - Frisbee for Masters
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Pick a throwing style that suits you. Classic Mode lets you set direction, curve and power one after the other. Swipe Mode is a single stroke of the finger: a faster stroke flies further and a bent one curves.
 
+### Controls
+
+- **Computer:** A and D aim, W and S choose the curve, Q changes the throw type, drag the slider for power and press Space at the right moment to release.
+- **Phone and tablet:** Drag to aim and tap to release, or swipe upward in Swipe Mode.
+
+## Tips for Disc Golf 3D - Frisbee for Masters
+
+- In Classic Mode, watch the yellow ring: it shows where the disc should land.
+- Check the weather before a long throw.
+- Use a curve to go around trees instead of over them.

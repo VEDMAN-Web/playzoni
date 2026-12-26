@@ -22,21 +22,40 @@ tags:
   - "competitive-games"
   - "decision-games"
   - "mind-games"
+developer: "Aiwa Int"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play LetterHold free online at Playzoni. A match 3 game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free match 3 game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Spell words on a 15x15 board and catch the triple squares in LetterHold. Play against a bot, a friend or online. Free word game."
+intro: "LetterHold is a word board game for people who like to count. The game shows what your word is worth before you play it, so you can compare ideas."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Drag tiles to the board, then use the buttons: Play, Undo, Pass, Exchange, Shuffle and Hint."
+  mobile: "Drag tiles with your finger and use the same buttons."
 featured: false
 popularity: 2026
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Can I play LetterHold with a friend?"
+    a: "Yes, on one screen or online with an invite or a room code."
+  - q: "What does a blank tile do?"
+    a: "It can be any letter you need."
 ---
 
 ## How to play LetterHold
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drag letters from your rack onto the board to make a word that touches the words already there. Coloured squares multiply a letter or the whole word. When the bag has no tiles left and one player has used up their rack, the higher score wins.
 
+### Controls
+
+- **Computer:** Drag tiles to the board, then use the buttons: Play, Undo, Pass, Exchange, Shuffle and Hint.
+- **Phone and tablet:** Drag tiles with your finger and use the same buttons.
+
+## Tips for LetterHold
+
+- Add one letter to a word that is already there to score both.
+- Shuffle your rack when you see nothing.
+- Use all your tiles in one turn for a bonus.
+
+## Ways to play
+
+Play a bot on easy, medium or hard, pass one device between two to four people, or go online with a room code or a quick match. Word lists exist for English, Ukrainian and Polish.

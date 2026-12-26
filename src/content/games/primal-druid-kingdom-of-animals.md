@@ -21,20 +21,34 @@ tags:
   - "open-world-games"
   - "wizard-games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Primal Druid - Kingdom of Animals free online at Playzoni. An adventure game that runs in your browser on any device, no download needed."
-intro: "This is a free adventure game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Tame wolves, beasts and dragons and lead them into battle in Primal Druid - Kingdom of Animals. A free open-world adventure online."
+intro: "Primal Druid makes you the leader of an army with claws. Animals you beat in battle join you, from small critters to an alpha wolf and even dragons."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD to move."
+  mobile: "Tap and drag on the screen to move."
 featured: false
 popularity: 83
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I tame a creature?"
+    a: "Beat it in battle, and it joins your side."
+  - q: "What can I craft?"
+    a: "Artifacts, from rare materials you find in the world."
 ---
 
 ## How to play Primal Druid - Kingdom of Animals
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Walk through the wild, fight an animal and win it for your team. Collect materials on the way to craft artifacts and make your creatures stronger. Missions give you rewards and lead you to harder places.
 
+### Controls
+
+- **Computer:** WASD to move.
+- **Phone and tablet:** Tap and drag on the screen to move.
+
+## Tips for Primal Druid - Kingdom of Animals
+
+- Start with small animals to build a group quickly.
+- Upgrade the creatures you use in every fight.
+- Pick up materials even when you do not need them yet.

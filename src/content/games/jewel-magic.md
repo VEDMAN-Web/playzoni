@@ -15,21 +15,36 @@ tags:
   - "jewel-games"
   - "color-matching-games"
   - "relaxing-games"
+developer: "Inlogic Software s.r.o."
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Jewel Magic free online at Playzoni. A match 3 game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free match 3 game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Swap gems, line up three or more and make bombs for bigger scores in Jewel Magic. A classic match-3 game, free in your browser."
+intro: "Jewel Magic is match-3 without extras you need to study. Swap two gems, make a line and collect enough points to pass the level."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click and drag a gem to swap it."
+  mobile: "Swipe a gem to swap it."
 featured: false
 popularity: 345
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I make a bomb?"
+    a: "Match more than the simple three in one move."
+  - q: "How do I pass a level?"
+    a: "Collect enough points before you run out of moves or time."
 ---
 
 ## How to play Jewel Magic
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Swap neighbouring gems so that three or more of one colour are in a row. Bigger matches create bombs, which clear more gems and score more. Reach the target before your moves or your time run out.
 
+### Controls
+
+- **Computer:** Click and drag a gem to swap it.
+- **Phone and tablet:** Swipe a gem to swap it.
+
+## Tips for Jewel Magic
+
+- Set off bombs near the middle, where they hit the most gems.
+- Scan the board for a match of four before you move.
+- Keep your power-ups for the last moves.

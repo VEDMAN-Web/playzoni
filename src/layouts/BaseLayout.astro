@@ -64,11 +64,14 @@ const adminConfigEnabled = import.meta.env.PUBLIC_ADMIN_CONFIG_ENABLED === 'true
     {ads && <script is:inline src="/ads-boot.js"></script>}
   </head>
   <body>
+    {/* Cloudflare rewrites email addresses into links to a page that does not exist; this keeps them as they are. */}
+    <Fragment set:html="<!--email_off-->" />
     <slot name="header" />
     <main class={mainClass}>
       <slot />
     </main>
     <slot name="footer" />
+    <Fragment set:html="<!--/email_off-->" />
     <script>
       import { startTileMotion } from '../lib/tile-motion';
       import { startTilePreview } from '../lib/tile-preview';

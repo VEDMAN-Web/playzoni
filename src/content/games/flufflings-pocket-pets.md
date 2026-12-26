@@ -15,21 +15,36 @@ tags:
   - "cute-games"
   - "pet-games"
   - "kitty-games"
+developer: "Morphysm"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Flufflings: Pocket Pets free online at Playzoni. A simulation game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free simulation game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Put out food and toys, meet stray kittens and give them a home in Flufflings: Pocket Pets. A gentle cat game you can play free online."
+intro: "Flufflings: Pocket Pets gives you a small yard and lets the cats decide. If they like the food and the toys, they come, and some of them stay for good."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Drag food or water into a bowl, drag the ball to play, hold a cat to read about it and click the gate to stop new visitors."
+  mobile: "The same with your finger: drag food, throw the ball, hold a cat to read about it and tap the gate."
 featured: false
 popularity: 284
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I adopt a cat?"
+    a: "Put a collar on it. An adopted cat never leaves."
+  - q: "How do I earn coins?"
+    a: "Cats that leave happy drop coins in the yard."
 ---
 
 ## How to play Flufflings: Pocket Pets
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Leave food out and wait for the first visitors. Cats that go home happy leave coins, which buy more toys and decorations. When you want to keep a cat, put a collar on it.
 
+### Controls
+
+- **Computer:** Drag food or water into a bowl, drag the ball to play, hold a cat to read about it and click the gate to stop new visitors.
+- **Phone and tablet:** The same with your finger: drag food, throw the ball, hold a cat to read about it and tap the gate.
+
+## Tips for Flufflings: Pocket Pets
+
+- Fill the bowls before you buy decorations.
+- Hold a cat to see its character before you adopt it.
+- Close the gate when there are more cats than food.

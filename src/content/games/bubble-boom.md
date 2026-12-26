@@ -17,21 +17,36 @@ tags:
   - "1-player-games"
   - "color-matching-games"
   - "borwser-games"
+developer: "Mnogoigrovka"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Bubble Boom free online at Playzoni. A bubble shooter game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free bubble shooter game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Aim, shoot and pop groups of three or more in Bubble Boom, a classic bubble shooter with colourful levels. Free to play in your browser."
+intro: "Bubble Boom is a bubble shooter in the classic style: match three or more of one colour and they pop. The bubbles slowly move down, so you cannot wait forever."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Aim with the mouse and click to shoot."
+  mobile: "Aim with your finger and let go to shoot."
 featured: false
 popularity: 147
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Why did my game end?"
+    a: "The bubbles came down to the bottom line. Work faster on the lowest rows next time."
+  - q: "How many bubbles do I need to match?"
+    a: "At least three of the same colour."
 ---
 
 ## How to play Bubble Boom
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Aim at a group of the same colour and shoot to add yours. Three or more together pop and disappear. If the bubbles reach the line at the bottom of the screen, the game is over.
 
+### Controls
+
+- **Computer:** Aim with the mouse and click to shoot.
+- **Phone and tablet:** Aim with your finger and let go to shoot.
+
+## Tips for Bubble Boom
+
+- Clear the lowest bubbles first when the ceiling gets close.
+- Pop a group high up to drop everything that hangs below it.
+- Bounce a shot off the side wall to reach a colour behind others.

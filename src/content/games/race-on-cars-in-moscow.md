@@ -19,20 +19,40 @@ tags:
   - "open-world-games"
   - "vehicles-games"
   - "speed-games"
+developer: "102SQUAD"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Race On Cars in Moscow free online at Playzoni. A racing game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free racing game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Weave through Moscow traffic, tune your car and take parking missions in Race On Cars in Moscow. A free 3D driving game online."
+intro: "Race On Cars in Moscow starts as a highway run through heavy traffic and turns out to be more. There is an open map with parking missions, races against other players and a garage full of tuning options."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD or the arrow keys to drive, Q and E for the turn signals, Z for the hazard lights and C for the camera."
+  mobile: "Use the buttons or the steering wheel on the screen. You can switch between them in the settings."
 featured: false
 popularity: 2262
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I earn money?"
+    a: "Complete missions on the open map."
+  - q: "Can I race other players?"
+    a: "Yes, in the competitive mode."
 ---
 
 ## How to play Race On Cars in Moscow
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+On the highway you drive as far as you can without a crash. On the open map you take parking missions, which pay money. Use it to improve your car or to buy a better one.
+
+### Controls
+
+- **Computer:** WASD or the arrow keys to drive, Q and E for the turn signals, Z for the hazard lights and C for the camera.
+- **Phone and tablet:** Use the buttons or the steering wheel on the screen. You can switch between them in the settings.
+
+## Tips for Race On Cars in Moscow
+
+- Earn money with parking missions when the highway is not going well.
+- Keep some distance, because cars change lanes.
+- Improve the brakes and the handling, not only the speed.
+
+## Modes and tuning
+
+Besides the traffic run there is an endless drive, a competitive mode with a top league and the parking mode. You can lower the car, change the wheels and repaint it.

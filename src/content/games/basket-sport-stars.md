@@ -21,21 +21,42 @@ tags:
   - "fast-paced-games"
   - "2-player-basketball"
   - "addictive-games"
+developer: "Cursora Labs"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Basket Sport Stars free online at Playzoni. An arcade game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free arcade game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Play fast 90-second basketball matches in Basket Sport Stars. Take on the computer, enter a tournament or share one keyboard with a friend."
+intro: "Basket Sport Stars is quick arcade basketball with short matches, bright courts and plenty of ball stealing. Play alone against the computer or challenge a friend on the same keyboard."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "The controls are listed on the game's start screen. In 2 player mode both players share one keyboard."
+  mobile: "Use the buttons on the screen to move, jump, shoot and attack."
 featured: false
 popularity: 1878
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How long is a match?"
+    a: "A Quick Match lasts 90 seconds, and the player with more points at the end wins."
+  - q: "Can two people play Basket Sport Stars together?"
+    a: "Yes. 2 Player Mode is local, so both of you play on the same keyboard."
 ---
 
 ## How to play Basket Sport Stars
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Jump up to the ball, then keep the shooting control pressed to aim. A dotted line shows the path of the ball, and the aim marker turns green for a moment when the shot has a good chance. Let go in that moment.
 
+When the other player has the ball, get close and attack. After enough hits they drop it and you can take over.
+
+### Controls
+
+- **Computer:** The controls are listed on the game's start screen. In 2 player mode both players share one keyboard.
+- **Phone and tablet:** Use the buttons on the screen to move, jump, shoot and attack.
+
+## Tips for Basket Sport Stars
+
+- Release on green instead of holding longer.
+- Use Practice Mode to learn the aim line before you enter a tournament.
+- Attack right after a missed shot, when the ball is loose.
+
+## Four ways to play
+
+Quick Match is a 90-second game where the higher score wins. Tournament Mode is a run of opponents up to a final. Practice Mode has no pressure, and 2 Player Mode puts two people on one keyboard. Gift boxes on the court hold power-ups that can turn a match around.

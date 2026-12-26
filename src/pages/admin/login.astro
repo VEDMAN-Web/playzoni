@@ -10,13 +10,13 @@ import '../../styles/admin.css';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex,nofollow" />
     <meta name="referrer" content="same-origin" />
-    <title>Sign in | Playzoni Admin</title>
+    <title>Playzoni team sign-in</title>
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   </head>
   <body class="adm login-page" data-pagefind-ignore="all">
     <main class="login-card">
       <p class="adm-brand login-brand"><img src="/icon.svg" width="32" height="32" alt="" /><span class="adm-brand-text">playzoni <b>admin</b></span></p>
-      <h1>Sign in</h1>
+      <h1>Playzoni team sign-in</h1>
       <form data-login novalidate>
         <div class="adm-field">
           <label for="login-id">ID</label>
@@ -29,6 +29,13 @@ import '../../styles/admin.css';
         <p class="adm-error-text" role="alert" data-login-error hidden></p>
         <button class="adm-btn adm-btn-primary login-btn" type="submit">Sign in</button>
       </form>
+      <p class="login-note">
+        For the Playzoni team only. Players never need an account, and we never ask players for a password.
+      </p>
+      <p class="login-note">
+        <a href="/">Back to the games</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a><br />
+        Playzoni is run by SparkBeta Tech, Surat, India.
+      </p>
       <noscript><p class="adm-empty">The admin needs JavaScript. Please turn it on.</p></noscript>
     </main>
   </body>
@@ -59,6 +66,16 @@ import '../../styles/admin.css';
   }
   .login-brand {
     margin: 0;
+  }
+  .login-note {
+    margin: var(--s-4) 0 0;
+    color: var(--c-ink-2);
+    font: var(--t-small);
+  }
+  .login-note a {
+    display: inline-block;
+    padding: var(--s-2) 0;
+    color: var(--c-primary-dark);
   }
   .login-btn {
     width: 100%;

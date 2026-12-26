@@ -18,21 +18,36 @@ tags:
   - "destruction-games"
   - "demolition-cars-games"
   - "offroad-car"
+developer: "MaksLead.Games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Truck Slam free online at Playzoni. An action game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free action game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Swing a spinning mace and smash the other monster truck in Truck Slam. Play levels alone or duel a friend on one screen. Free online."
+intro: "Truck Slam puts two monster trucks in a small arena and gives each of them a mace. It is over quickly, and then you want a rematch."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Player 1: A and D to move, Q to jump and S or Space to swing. Player 2: left and right arrows to move, up to jump and down or Enter to swing."
+  mobile: "Use the buttons for left, right, jump and swing."
 featured: false
 popularity: 1946
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Is Truck Slam a 2 player game?"
+    a: "Yes, there is a local mode on one screen, and a mode for one player."
+  - q: "What can I upgrade?"
+    a: "The wheels, the body and the mace."
 ---
 
 ## How to play Truck Slam
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Drive at your rival and swing so that the mace hits them before theirs hits you. Alone you play level by level and collect cogs, and after each win you choose an upgrade. With a friend you fight on the same screen.
 
+### Controls
+
+- **Computer:** Player 1: A and D to move, Q to jump and S or Space to swing. Player 2: left and right arrows to move, up to jump and down or Enter to swing.
+- **Phone and tablet:** Use the buttons for left, right, jump and swing.
+
+## Tips for Truck Slam
+
+- Jump over a swing and hit back while the other mace is behind the truck.
+- Upgrade the mace first if your fights take too long.
+- Do not sit in a corner.

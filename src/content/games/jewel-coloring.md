@@ -20,21 +20,36 @@ tags:
   - "jewel-games"
   - "mind-games"
   - "relaxing-games"
+developer: "DRA"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Jewel Coloring free online at Playzoni. A puzzle game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free puzzle game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Put gems into cells of the same colour and uncover sparkling pictures in Jewel Coloring. A relaxed puzzle with daily challenges. Free."
+intro: "Jewel Coloring is like colouring by number with gemstones. Every gem has a cell in its own colour, and when all of them are home, a picture appears."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click to choose and place gems, hold and drag to move the board, and use the wheel to zoom."
+  mobile: "Tap to choose and place gems, drag to move the board and pinch to zoom."
 featured: false
 popularity: 351
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What helps when I am stuck?"
+    a: "There are three tools: a wand, a broom and a magnet."
+  - q: "Are there daily puzzles?"
+    a: "Yes, and if you finish all of them in a month you earn a trophy."
 ---
 
 ## How to play Jewel Coloring
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Choose a gem and then the cell where it should go. When there is no free way, park gems in the buffer under the board. Finish all gems of one colour and you get extra buffer places.
 
+### Controls
+
+- **Computer:** Click to choose and place gems, hold and drag to move the board, and use the wheel to zoom.
+- **Phone and tablet:** Tap to choose and place gems, drag to move the board and pinch to zoom.
+
+## Tips for Jewel Coloring
+
+- Finish one colour completely as early as you can, for the extra space.
+- Do not fill the buffer to the last place.
+- Zoom out now and then to find gems you missed.

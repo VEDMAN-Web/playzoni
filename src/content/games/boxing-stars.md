@@ -17,21 +17,36 @@ tags:
   - "arena-games"
   - "combat-games"
   - "games-for-pc"
+developer: "Inlogic Software s.r.o."
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Boxing Stars free online at Playzoni. A sports game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free sports game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Train, block and punch your way from underground fights to the championship in Boxing Stars, a free boxing game for phone and computer."
+intro: "Boxing Stars follows a fighter from the underground circuit to the title. You win by knockout, so timing and defence matter as much as power."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Follow the control hints on the first screen of the game."
+  mobile: "Use the touch buttons on the screen."
 featured: false
 popularity: 1604
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I win a match?"
+    a: "Knock out your opponent before time is up."
+  - q: "What do rewards do?"
+    a: "They improve your boxer's skills, so you can take on stronger tournaments."
 ---
 
 ## How to play Boxing Stars
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Mix punches, blocks and footwork until your opponent goes down. You have to do it before the timer runs out. Each win brings rewards that improve your skills and open better tournaments.
 
+### Controls
+
+- **Computer:** Follow the control hints on the first screen of the game.
+- **Phone and tablet:** Use the touch buttons on the screen.
+
+## Tips for Boxing Stars
+
+- Block first and hit back while the other fighter recovers.
+- Spend rewards before you enter a harder tournament.
+- Watch the timer, because a careful fight can still run out of time.

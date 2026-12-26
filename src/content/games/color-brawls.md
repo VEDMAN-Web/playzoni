@@ -17,21 +17,36 @@ tags:
   - "android-games"
   - "painting-games"
   - "borwser-games"
+developer: "DOAL.dev"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Color Brawls free online at Playzoni. A multiplayer game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free multiplayer game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Fight rivals with bright paint in Color Brawls, a fast online action game that starts right away on phone and computer. Free, no download."
+intro: "Color Brawls is an online shooter where colour is your weapon. Matches are fast, the places change, and you can join from a phone or a computer."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD or the arrow keys to move, left click to shoot and Tab to pause."
+  mobile: "Use the joystick to move, swipe to look around and press the button to shoot."
 featured: false
 popularity: 1848
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Do I need an account?"
+    a: "No, you can start a match without signing up."
+  - q: "Does Color Brawls work on a phone?"
+    a: "Yes, there is a joystick for moving and a button for shooting."
 ---
 
 ## How to play Color Brawls
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Move around the arena, aim at your rivals and cover them in your colour before they do the same to you. Each location has its own layout and challenge, so look for cover as soon as you start.
 
+### Controls
+
+- **Computer:** WASD or the arrow keys to move, left click to shoot and Tab to pause.
+- **Phone and tablet:** Use the joystick to move, swipe to look around and press the button to shoot.
+
+## Tips for Color Brawls
+
+- Keep moving while you shoot.
+- Fight near a wall or a corner, so rivals can only come from one side.
+- Learn one location well before you try the next.

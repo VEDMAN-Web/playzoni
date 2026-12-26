@@ -22,20 +22,36 @@ tags:
   - "vehicles-games"
   - "iphone-games"
   - "demolition-cars-games"
+developer: "lilfungame"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play StreetRacer: Realistic Destruction free online at Playzoni. A racing game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free racing game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Tune a car, take it into an open world and break it in StreetRacer: Realistic Destruction. Slow motion, ramps and presses. Free online."
+intro: "StreetRacer: Realistic Destruction gives you an open world and no reason to drive carefully. Wheels roll off, panels bend, and you can repair the car and do it again."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD to drive, Space for the handbrake, Shift for boost, C for the camera, B for slow motion, K to repair, R to reset and N for a new car."
+  mobile: "Tap the buttons on the screen."
 featured: false
 popularity: 2172
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Can I repair the car?"
+    a: "Yes, press K."
+  - q: "Is there a story or a goal?"
+    a: "No, it is a sandbox. You set the goal."
 ---
 
 ## How to play StreetRacer: Realistic Destruction
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+There is no set goal. Drive around, look for ramps and presses, mix with the traffic and make up your own challenges. In the garage you can change the body, the wheels and the suspension first.
+
+### Controls
+
+- **Computer:** WASD to drive, Space for the handbrake, Shift for boost, C for the camera, B for slow motion, K to repair, R to reset and N for a new car.
+- **Phone and tablet:** Tap the buttons on the screen.
+
+## Tips for StreetRacer: Realistic Destruction
+
+- Press K instead of starting again when the car is broken.
+- Use slow motion in the air to see the landing.
+- Change the suspension and drive over the same ramp again.

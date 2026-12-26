@@ -18,21 +18,36 @@ tags:
   - "incremental-games"
   - "ai-games"
   - "1-player-games"
+developer: "Westeren Games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Tiny Sports Empire Idle free online at Playzoni. A basketball game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free basketball game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Turn one basketball team into a six-sport business in Tiny Sports Empire Idle. Matches run by themselves. Free idle game online."
+intro: "Tiny Sports Empire Idle makes you the manager, not the player. Matches run on their own, and your work is to spend the money well."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click to buy upgrades, recruit players and use skills."
+  mobile: "Tap to buy upgrades, recruit players and use skills."
 featured: false
 popularity: 2003
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Do I play the matches?"
+    a: "No, they are simulated. You manage the team."
+  - q: "Do I earn when I am away?"
+    a: "Yes, the empire keeps growing while you are offline."
 ---
 
 ## How to play Tiny Sports Empire Idle
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Start with basketball. Every match brings money, which goes into training, gear and new players. When your team is strong enough you climb the leagues and open the next sport: hockey, soccer, rugby, volleyball and baseball.
 
+### Controls
+
+- **Computer:** Click to buy upgrades, recruit players and use skills.
+- **Phone and tablet:** Tap to buy upgrades, recruit players and use skills.
+
+## Tips for Tiny Sports Empire Idle
+
+- Raise the win chance first, because wins pay for everything else.
+- Open a new sport as soon as you can: it is another income.
+- Give the best gear to your strongest player.

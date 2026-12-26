@@ -16,21 +16,40 @@ tags:
   - "addictive-games"
   - "incremental-games"
   - "chicken-games"
+developer: "Quantum Games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play The MachinEGG free online at Playzoni. An idle game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free idle game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Raise chickens, sell eggs and automate the farm until you can retire in The MachinEGG. A calm idle clicker, free in your browser."
+intro: "The MachinEGG has a clear life plan: sell enough eggs to retire. You begin with a few chickens and end with a farm that works without you."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click to buy chickens, collect eggs and get upgrades."
+  mobile: "Tap to buy chickens, collect eggs and get upgrades."
 featured: false
 popularity: 101
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "What is the goal?"
+    a: "Earn enough money to retire."
+  - q: "Does the farm run by itself?"
+    a: "Yes, once you have unlocked the machines for each step."
 ---
 
 ## How to play The MachinEGG
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Buy chickens, feed them, collect the eggs and bring them to the market. As the money grows you unlock machines that do each of these steps for you. The game is won when you can afford to stop.
 
+### Controls
+
+- **Computer:** Click to buy chickens, collect eggs and get upgrades.
+- **Phone and tablet:** Tap to buy chickens, collect eggs and get upgrades.
+
+## Tips for The MachinEGG
+
+- Automate the job that costs you the most clicks.
+- More chickens need more food, so grow both together.
+- Finish the normal mode before you try the handicaps.
+
+## Modes for later
+
+There is a speedrun mode, two handicap challenges with changed rules and an endless mode for people who do not want to retire.

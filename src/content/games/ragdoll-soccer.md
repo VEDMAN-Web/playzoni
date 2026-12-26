@@ -22,20 +22,36 @@ tags:
   - "2d-games"
   - "addictive-games"
   - "borwser-games"
-addedDate: 2026-11-10
-updatedDate: 2026-11-10
-description: ""
-intro: ""
+developer: "x7-games"
+addedDate: 2026-12-27
+updatedDate: 2026-12-27
+description: "Score goals with a floppy stickman in Ragdoll Soccer, a funny 2D football game for one player or two on one screen. Free online."
+intro: "Ragdoll Soccer looks like football until your player starts to move. Legs and arms go everywhere, and sometimes that is exactly how the ball goes in."
 controls:
-  desktop: ""
-  mobile: ""
+  desktop: "The keys for one and two players are shown when the game starts."
+  mobile: "Use the buttons on the screen."
 featured: false
 popularity: 2724
-status: "draft"
-faq: []
+status: "published"
+quick: true
+faq:
+  - q: "Is Ragdoll Soccer a 2 player game?"
+    a: "Yes, you can play alone or with a friend on the same screen."
+  - q: "Can I change my player?"
+    a: "Yes, new looks become available as you play."
 ---
 
 ## How to play Ragdoll Soccer
 
+Outscore your rival before the clock reaches zero. Move your stickman into the ball and use his swinging legs to kick it. Power-ups can change a match, so pick them up when you see them.
 
+### Controls
 
+- **Computer:** The keys for one and two players are shown when the game starts.
+- **Phone and tablet:** Use the buttons on the screen.
+
+## Tips for Ragdoll Soccer
+
+- Stay between the ball and your own goal.
+- A small touch is often better than a big swing.
+- Fetch the power-up when your rival is far from the ball.

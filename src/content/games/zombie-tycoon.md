@@ -21,21 +21,40 @@ tags:
   - "incremental-games"
   - "mission-games"
   - "resource-management-games"
+developer: "John Hany"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Zombie Tycoon free online at Playzoni. A zombie game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free zombie game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Hunt zombie vegetables, can them and run the last food stand in the wasteland in Zombie Tycoon. A free tycoon game in your browser."
+intro: "Zombie Tycoon is a restaurant game after the end of the world. The vegetables have become monsters, people are still hungry, and you own the only food stand."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD or the arrow keys to move. Space or Enter skips the talking."
+  mobile: "Drag anywhere on the screen to move."
 featured: false
 popularity: 1547
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I pick things up?"
+    a: "Walk onto the spot. Picking up, dropping off and paying are automatic."
+  - q: "Who can I hire?"
+    a: "Cashiers, delivery workers and hunters."
 ---
 
 ## How to play Zombie Tycoon
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Go into the fields with your torch and hunt tomatoes and cucumbers that fight back. Bring them to the kitchen, put them through the canning machine, fill the stand and take the money. You only have to walk: everything happens by itself when you step on the right spot.
 
+### Controls
+
+- **Computer:** WASD or the arrow keys to move. Space or Enter skips the talking.
+- **Phone and tablet:** Drag anywhere on the screen to move.
+
+## Tips for Zombie Tycoon
+
+- Keep the canning machine busy, because it feeds the whole line.
+- Hire a cashier first, so you can stay in the fields.
+- Open costume boxes: some outfits make you faster or richer.
+
+## From one stand to an outpost
+
+New buildings include more kitchens and stands, a warehouse and a lodge. Cashiers, delivery workers and hunters can take over the work step by step.

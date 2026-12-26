@@ -18,12 +18,12 @@ Action is a wide word. Some games are quick and simple, with one button and a st
 
 ## Top action games to start with
 
-- Frostport: a snowy adventure with fast movement and simple controls.
-- Super Chop: Forest Hero: chop your way through a forest, one swing at a time.
-- Jelly Gobble: a playful eating game where every bite makes you bigger.
-- Stick Fight Arena: short arena fights that are easy to learn and hard to master.
-- Extreme Police Chase: a fast chase game with bold turns and plenty of speed.
-- Bug War: a battle game with quick reactions and colourful units.
+- [Frostport](/game/frostport): a snowy adventure with fast movement and simple controls.
+- [Super Chop: Forest Hero](/game/super-chop-forest-hero): chop your way through a forest, one swing at a time.
+- [Jelly Gobble](/game/jelly-gobble): a playful eating game where every bite makes you bigger.
+- [Stick Fight Arena](/game/stick-fight-arena): short arena fights that are easy to learn and hard to master.
+- [Extreme Police Chase](/game/extreme-police-chase): a fast chase game with bold turns and plenty of speed.
+- [Bug War](/game/bug-war): defend the garden as a toy soldier through 18 stages.
 
 ## Types of action games
 

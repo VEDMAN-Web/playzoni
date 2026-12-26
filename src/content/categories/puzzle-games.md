@@ -18,12 +18,12 @@ Puzzles come in many forms. Some ask you to spot a pattern and place numbers or 
 
 ## Top puzzle games to start with
 
-- Jewel Coloring: fill the picture with colour one piece at a time.
-- Jewel Magic: match jewels in a bright board that rewards clever combinations.
-- Sudoku: fill every row, column and box with the numbers from 1 to 9.
-- CatDoku: a friendly take on number placement with cats in the puzzle.
-- Master of 3 Tiles: line up three matching tiles and clear the board.
-- Tile Valley: slide and match tiles through a small valley of levels.
+- [Jewel Coloring](/game/jewel-coloring): put gems into cells of their own colour until a picture appears.
+- [Jewel Magic](/game/jewel-magic): match jewels in a bright board that rewards clever combinations.
+- [Sudoku](/game/sudoku): fill every row, column and box with the numbers from 1 to 9.
+- [CatDoku](/game/catdoku): a friendly take on number placement with cats in the puzzle.
+- [Master of 3 Tiles](/game/master-of-3-tiles): line up three matching tiles and clear the board.
+- [Tile Valley](/game/tile-valley): collect three matching tiles before your seven places are full.
 
 ## Types of puzzle games
 

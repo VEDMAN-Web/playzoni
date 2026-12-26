@@ -14,21 +14,36 @@ categories:
 tags:
   - "1-player-games"
   - "cute-games"
+developer: "Bravestars"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Save The Pets: Draw to Save free online at Playzoni. A puzzle game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free puzzle game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Draw one line to protect a dog from bees, lava and spikes for 10 seconds in Save The Pets: Draw to Save. Free puzzle game online."
+intro: "Save The Pets gives you one tool, a line, and one job: keep the dog safe for 10 seconds. The bees are fast, and they are not the only problem."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Hold the left mouse button and draw."
+  mobile: "Draw with your finger."
 featured: false
 popularity: 298
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How long do I have to protect the dog?"
+    a: "At least 10 seconds."
+  - q: "How do I get more stars?"
+    a: "Use a shorter line."
 ---
 
 ## How to play Save The Pets: Draw to Save
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Look at the level, then draw a line that covers the dog. When you lift your finger, everything starts to move. A line that rests on solid ground holds better than one that hangs in the air. Shorter lines earn more stars.
 
+### Controls
+
+- **Computer:** Hold the left mouse button and draw.
+- **Phone and tablet:** Draw with your finger.
+
+## Tips for Save The Pets: Draw to Save
+
+- Rest both ends of the line on something solid.
+- A closed shape around the dog is safe, but it costs stars.
+- Pass the level first, then try it again with a shorter line.

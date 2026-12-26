@@ -16,21 +16,36 @@ tags:
   - "fullscreen-games"
   - "1-player-games"
   - "defense-games"
+developer: "Beedo Games"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Chicken Merge 2 free online at Playzoni. A strategy game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free strategy game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Merge chickens into stronger fighters and hold the line against zombie dogs in Chicken Merge 2. A free merge and defence game online."
+intro: "Chicken Merge 2 combines merging with tower defence. Your chickens stand on the left, the zombies come from the right, and coins from each kill pay for the next chicken."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Click to train a chicken, then drag birds to merge or move them."
+  mobile: "Tap to train a chicken, then drag birds with your finger to merge or move them."
 featured: false
 popularity: 62
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "How do I get a stronger chicken?"
+    a: "Drag two chickens of the same level together. They become one bird of the next level."
+  - q: "Where do coins come from?"
+    a: "Defeated zombies drop them, and finished missions give extra."
 ---
 
 ## How to play Chicken Merge 2
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Train a chicken, then drag it onto another of the same level to make one stronger bird. Put your birds on the grid so every lane is covered. Clear the wave, collect the coins and build up before the next one.
 
+### Controls
+
+- **Computer:** Click to train a chicken, then drag birds to merge or move them.
+- **Phone and tablet:** Tap to train a chicken, then drag birds with your finger to merge or move them.
+
+## Tips for Chicken Merge 2
+
+- Put your toughest birds in front, where the first hits land.
+- Keep a few coins for the middle of a wave instead of spending all of them at the start.
+- Power-ups recharge slowly, so wait for a real rush.

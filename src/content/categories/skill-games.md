@@ -18,12 +18,12 @@ Skill games are usually simple to start and hard to master. A single button or a
 
 ## Top skill games to start with
 
-- Log Flyer: Grandpa Takes Off: time your launches and send the log as far as you can.
-- Disc Golf 3D: a throwing game where aim and spin decide the result.
-- Cricket Mania: time your shots and read each delivery before you swing.
-- Hole Feast: a quick game of timing and pulling, where each move counts.
-- Freekick Hero: bend the ball around the wall with a well-timed kick.
-- Melon Maker: Fruit Game: drop and merge fruit with careful placement.
+- [Log Flyer: Grandpa Takes Off](/game/log-flyer-grandpa-takes-off): time your launches and send the log as far as you can.
+- [Disc Golf 3D](/game/disc-golf-3d-frisbee-for-masters): a throwing game where aim and spin decide the result.
+- [Cricket Mania](/game/cricket-mania): time your shots and read each delivery before you swing.
+- [Hole Feast](/game/hole-feast): grow a hole by swallowing everything smaller than it.
+- [Freekick Hero](/game/freekick-hero): bend the ball around the wall with a well-timed kick.
+- [Melon Maker: Fruit Game](/game/melon-maker-fruit-game): drop and merge fruit with careful placement.
 
 ## Types of skill games
 

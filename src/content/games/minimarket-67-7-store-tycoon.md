@@ -20,20 +20,34 @@ tags:
   - "incremental-games"
   - "roblox-tycoon"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Minimarket 67/7: Store Tycoon free online at Playzoni. A simulation game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free simulation game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Fill the shelves, serve customers and hire staff in Minimarket 67/7: Store Tycoon. A relaxed shop game you can play free online."
+intro: "Minimarket 67/7 hands you the keys to a very small shop. You carry the boxes yourself at first, and later you have people for that."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "WASD or the arrow keys to walk."
+  mobile: "Use the joystick at the bottom of the screen."
 featured: false
 popularity: 163
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Is it complicated?"
+    a: "No, you walk, carry and upgrade. The rules are easy."
+  - q: "Can staff do the work for me?"
+    a: "Yes, employees take over tasks, and you can upgrade them too."
 ---
 
 ## How to play Minimarket 67/7: Store Tycoon
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Bring products to the shelves, serve the customers and use the money to get faster. Hire staff, upgrade the equipment and open new parts of the shop. Bit by bit the shop runs without you carrying everything.
 
+### Controls
+
+- **Computer:** WASD or the arrow keys to walk.
+- **Phone and tablet:** Use the joystick at the bottom of the screen.
+
+## Tips for Minimarket 67/7: Store Tycoon
+
+- Never let the first shelf stand empty.
+- Hire someone for the job you do most often.
+- Buy speed before you buy more space.

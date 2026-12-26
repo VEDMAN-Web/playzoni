@@ -14,21 +14,40 @@ tags:
   - "1-player-games"
   - "beauty-games"
   - "holiday-games"
+developer: "Zop Technologies WLL"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play BFF Easter Photobooth Party free online at Playzoni. A dress up game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free dress up game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Get ready for an Easter photo party: makeup, outfits, DIY props and a decorated photo frame in BFF Easter Photobooth Party. Free online game."
+intro: "BFF Easter Photobooth Party is a dress-up and makeover game that ends with a group photo. You prepare the backdrop, make the props, do the makeup and choose the outfit."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "Drag and drop with the mouse."
+  mobile: "Drag and drop with your finger."
 featured: false
 popularity: 1933
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Is there a time limit?"
+    a: "The stages are about creativity, so you can take your time with each one."
+  - q: "What do the glowing marks mean?"
+    a: "They show exactly where the tool in your hand should go next."
 ---
 
 ## How to play BFF Easter Photobooth Party
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Work through the stages one by one. Pick a tool, drag it to where it is needed and watch for the glowing hints on the face that show the next spot. The first stages explain themselves, and later ones leave the choices to you.
 
+### Controls
+
+- **Computer:** Drag and drop with the mouse.
+- **Phone and tablet:** Drag and drop with your finger.
+
+## Tips for BFF Easter Photobooth Party
+
+- Choose the backdrop colours first, then match the outfit to them.
+- Try jewelry after the hairstyle, because some hair hides it.
+- Save the stickers for the end, when you can see the whole photo.
+
+## What you do in each stage
+
+Decorate the curtain behind the photo booth, cut out a prop and cover it in glitter, add eyeliner, eyeshadow and blush, then mix hair, tops, bottoms and jewelry. Last comes the photo with friends and a frame you fill with stickers and text.

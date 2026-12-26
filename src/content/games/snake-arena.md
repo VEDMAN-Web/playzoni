@@ -21,21 +21,40 @@ tags:
   - "slither-io"
   - "slitherio-games"
   - "snake-io"
+developer: "John Hany"
 addedDate: 2026-11-11
-updatedDate: 2026-11-11
-description: "Play Snake Arena free online at Playzoni. A .io game you can play in your browser on phone, tablet or computer, with no download."
-intro: "This is a free .io game you can play right here in your browser. It works on phones, tablets and computers, with no download and no sign-up."
+updatedDate: 2026-12-27
+description: "Grow, boost and trap other snakes in Snake Arena, a free multiplayer .io game with extra modes and a daily leaderboard to climb."
+intro: "Snake Arena puts the classic snake into an arena with other players. You can look the way you want, but you still have to stay out of everyone's body."
 controls:
-  desktop: "Shown on the first screen of the game."
-  mobile: "Shown on the first screen of the game."
+  desktop: "The snake follows the mouse, and a left click gives a boost."
+  mobile: "Use the joystick to move and the button to boost."
 featured: false
 popularity: 2048
 status: "published"
 quick: true
-faq: []
+faq:
+  - q: "Is Snake Arena multiplayer?"
+    a: "Yes, you share the arena with other players."
+  - q: "Can I change how my snake looks?"
+    a: "Yes, and more options unlock as you play."
 ---
 
 ## How to play Snake Arena
 
-Press Play to start. The game shows its own controls on the first screen, so follow them to learn how to move, score and win.
+Collect dots to grow and power-ups for an advantage. Do not run into other snakes. Use your boost to cut in front of a rival, so that they run into you. The biggest scores of the day are on the leaderboard.
 
+### Controls
+
+- **Computer:** The snake follows the mouse, and a left click gives a boost.
+- **Phone and tablet:** Use the joystick to move and the button to boost.
+
+## Tips for Snake Arena
+
+- Boost to escape or to block, not to travel.
+- Circle around food so others cannot reach it.
+- Pick up power-ups before you attack.
+
+## Modes with other rules
+
+In Boss Hunt everyone starts big and there is no food, so it is a fight from the first second. In Ghetto mode the food is rare and does not come back.

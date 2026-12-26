@@ -18,12 +18,12 @@ Each sport asks for a different kind of skill. Golf and cricket reward accuracy 
 
 ## Top sports games to start with
 
-- Disc Golf 3D: throw a disc through the course with careful aim and a steady hand.
-- Putt Party: a friendly mini golf game with short holes and bold colours.
-- Cricket Mania: bat, bowl and field in quick rounds of cricket.
-- Tiny Sports Empire Idle: build up a small sports empire while you are away.
-- Penalty Challenge: test your nerve in a shootout with a goalkeeper.
-- Mini Golf Battle: take turns on the course and try to finish with the fewest strokes.
+- [Disc Golf 3D](/game/disc-golf-3d-frisbee-for-masters): throw a disc through the course with careful aim and a steady hand.
+- [Putt Party](/game/putt-party): a friendly mini golf game with short holes and bold colours.
+- [Cricket Mania](/game/cricket-mania): all batting, no fielding. Read the ball and time your swing.
+- [Tiny Sports Empire Idle](/game/tiny-sports-empire-idle): manage teams in six sports while the matches run by themselves.
+- [Penalty Challenge](/game/penalty-challenge): test your nerve in a shootout with a goalkeeper.
+- [Mini Golf Battle](/game/mini-golf-battle): putt around slopes and walls in as few strokes as you can.
 
 ## Types of sports games
 
