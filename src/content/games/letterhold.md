@@ -24,7 +24,7 @@ tags:
   - "mind-games"
 developer: "Aiwa Int"
 addedDate: 2026-11-11
-updatedDate: 2026-12-27
+updatedDate: 2026-12-28
 description: "Spell words on a 15x15 board and catch the triple squares in LetterHold. Play against a bot, a friend or online. Free word game."
 intro: "LetterHold is a word board game for people who like to count. The game shows what your word is worth before you play it, so you can compare ideas."
 controls:
@@ -36,26 +36,46 @@ status: "published"
 quick: true
 faq:
   - q: "Can I play LetterHold with a friend?"
-    a: "Yes, on one screen or online with an invite or a room code."
-  - q: "What does a blank tile do?"
-    a: "It can be any letter you need."
+    a: "Yes. Two to four people can pass one device around, or you play online with an invite or a room code."
+  - q: "How many hints do you get?"
+    a: "Two hints per game, plus two wildcards that can stand for any letter."
+  - q: "Which languages does LetterHold have?"
+    a: "English, Ukrainian and Polish. Each has its own tiles and its own word list."
+  - q: "When does a game end?"
+    a: "As soon as there are no tiles left in the bag and one rack is empty. Then the points decide."
 ---
 
 ## How to play LetterHold
 
-Drag letters from your rack onto the board to make a word that touches the words already there. Coloured squares multiply a letter or the whole word. When the bag has no tiles left and one player has used up their rack, the higher score wins.
+You have a rack of letters and a board of 15x15 squares. Build a word, connect it to the words that are already there, and collect more points than the others. The game checks each word at once, so there is no arguing about spelling.
+
+LetterHold is a word board game with one friendly detail: while you lay the tiles, you see what the word is worth. You can try three ideas, compare the numbers and only then press Play.
 
 ### Controls
 
-- **Computer:** Drag tiles to the board, then use the buttons: Play, Undo, Pass, Exchange, Shuffle and Hint.
-- **Phone and tablet:** Drag tiles with your finger and use the same buttons.
+- **Computer:** drag tiles from the rack to the board with the mouse. The buttons are Play, Undo, Undo-all, Pass, Exchange, Shuffle and Hint.
+- **Phone and tablet:** drag the tiles with your finger and tap the same buttons.
+
+## Where the points come from
+
+- **Premium squares.** Some multiply one letter, others the whole word. A valuable letter belongs on the first kind, a long word on the second.
+- **Hooks.** Let your new word touch an old one so that the old one gets longer. Then both count. If TRAIN is on the board, you can write SOFA downwards with its S behind the N. You score for SOFA and for TRAINS.
+- **All seven tiles.** Using your whole rack in one turn brings 40 extra points.
+
+Remember that your opponent can use the same premium squares. If you cannot reach a good one yourself, at least do not build the road to it.
+
+## Bots, friends or strangers
+
+Alone, you play against up to three bots and set them to easy, medium or hard. With company, two to four players share a screen and hand it on after each turn. Online you can invite a friend, enter a room code or let the game look for an opponent. You can also just watch a live game, which is a nice way to pick up ideas.
+
+## Help for a bad rack
+
+Seven letters and no word? Shuffle first, because a new order often shows you something. A hint suggests a move, but you have only two. Exchange puts letters you do not want back into the bag. Pass gives your turn away, so it comes last.
 
 ## Tips for LetterHold
 
-- Add one letter to a word that is already there to score both.
-- Shuffle your rack when you see nothing.
-- Use all your tiles in one turn for a bonus.
-
-## Ways to play
-
-Play a bot on easy, medium or hard, pass one device between two to four people, or go online with a room code or a quick match. Word lists exist for English, Ukrainian and Polish.
+- Try the short word on a premium square against the long word without one. The score you see will often surprise you.
+- Keep a wildcard for the turn in which it completes a seven-tile word. In a short word it does very little.
+- Get rid of difficult letters while the bag is still full. Late in the game there are fewer places for them.
+- Do not use both hints early. The board gets tighter with every turn, and good moves are harder to find.
+- Look at the ends of words on the board first. That is where one extra letter opens a second word.

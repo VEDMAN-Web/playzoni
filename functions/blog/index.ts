@@ -21,7 +21,7 @@ export const onRequestGet = async (context: PagesContext): Promise<Response> => 
         .join('')}</ul>`
     : '<p>Our first game guides are on the way. Until then, <a href="/popular-games">play the most popular games</a>.</p>';
 
-  const body = `<p>Guides, tips and controls for the games players love most on Playzoni. A new guide appears here as soon as a game becomes popular with players.</p>${list}`;
+  const body = `<p>Guides, tips and controls for the games players love most on Playzoni. A new guide appears here as soon as a game becomes popular with players. For rules, strategy and help with whole kinds of games, see our <a href="/guides">game guides</a>.</p>${list}`;
   const jsonLd = `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Blog',

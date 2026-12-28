@@ -335,6 +335,11 @@ All tasks: follow DESIGN §Poki parity v2. After each task, take screenshots at 
 - Do: `/guides` with 10 original guides that link to published games; footer link; guide links on game pages.
 - Done when: `npm run check` passes and the pages work at 360, 390, 768 and 1280px.
 
+### T6.3 — Longer text on all live games
+- status: done · deps: T6.2
+- Do: rewrite body and FAQ of every published game from the maker's published facts, 330 to 620 words; auto blog posts noindex.
+- Done when: no page repeats another or its source, and `npm run check` passes.
+
 ---
 ## Phase 7 — Accounts (docs/ACCOUNTS.md) — after launch of the guest site
 ### T7.1 — API skeleton

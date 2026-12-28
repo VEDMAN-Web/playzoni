@@ -58,4 +58,4 @@ Towards the end, count. If six cards are left on the table and three in the deck
 
 ## Where to play
 
-[Solitaire Tripeaks](/game/solitaire-tripeaks) is the classic game with a deep sea theme. [Solitaire Emperor](/game/solitaire-emperor-secrets-of-fate) uses the same idea of going up and down by one, but every level has a new layout, long chains pay coins, and a gold card can keep a chain alive. Start with the first to learn the counting, then move on to the second for more variety.
+[Solitaire Tripeaks](/game/solitaire-tripeaks) is the classic game with a deep sea theme. [Solitaire Emperor](/game/solitaire-emperor-secrets-of-fate) is a close relative. There you take cards in falling order, from ace and king down to the low numbers, long chains pay coins, and a gold card can keep a chain alive. Start with the first to learn the counting, then try the second for a change of rules.

@@ -23,7 +23,7 @@ tags:
   - "snake-io"
 developer: "John Hany"
 addedDate: 2026-11-11
-updatedDate: 2026-12-27
+updatedDate: 2026-12-28
 description: "Grow, boost and trap other snakes in Snake Arena, a free multiplayer .io game with extra modes and a daily leaderboard to climb."
 intro: "Snake Arena puts the classic snake into an arena with other players. You can look the way you want, but you still have to stay out of everyone's body."
 controls:
@@ -34,27 +34,49 @@ popularity: 2048
 status: "published"
 quick: true
 faq:
-  - q: "Is Snake Arena multiplayer?"
-    a: "Yes, you share the arena with other players."
-  - q: "Can I change how my snake looks?"
-    a: "Yes, and more options unlock as you play."
+  - q: "Which game modes does Snake Arena have?"
+    a: "Five: Quick Play, Infinity, Boss Hunt, Ghetto and Battle Royale."
+  - q: "How long does a Quick Play round take?"
+    a: "120 seconds. If you want to play without a clock, choose Infinity."
+  - q: "How often can I spin the wheel of fortune?"
+    a: "Once an hour."
+  - q: "Can I change the look of my snake?"
+    a: "Yes. New parts for your snake unlock while you play, and so do new power-ups."
 ---
 
 ## How to play Snake Arena
 
-Collect dots to grow and power-ups for an advantage. Do not run into other snakes. Use your boost to cut in front of a rival, so that they run into you. The biggest scores of the day are on the leaderboard.
+You begin as a snake among other snakes, and everyone wants to be the longest. Collect the dots on the floor to grow. Touch the body of another snake and you are out.
+
+The others in the arena are real players, which makes them hard to predict. Your score goes towards the daily leaderboard, so there is a new race for the top every day. Snake Arena belongs to the .io games: easy rules, one shared arena, and a lot of people who want the same dots.
 
 ### Controls
 
-- **Computer:** The snake follows the mouse, and a left click gives a boost.
-- **Phone and tablet:** Use the joystick to move and the button to boost.
+- **Computer:** the snake follows the mouse, and a left click makes it faster.
+- **Phone and tablet:** joystick to steer, button to boost.
+
+## Long snakes have a problem too
+
+Length wins the game, but it does not protect your head. A tiny snake can still beat a giant if the giant runs into it. That is good news when you are small, because a clever position beats size.
+
+The boost is the tool for that. Come up beside another snake, speed up and pull across its path. It then has your body in front of it and very little time to turn. The same move is dangerous for you if there is a third snake on the other side, so check that the way is free.
+
+## Five modes and what changes
+
+- **Quick Play.** You have 120 seconds. Go for dots from the start, because there is no time to make up for a slow beginning.
+- **Infinity.** No clock at all. Here patience pays, and staying alive matters more than speed.
+- **Boss Hunt.** All snakes are huge when the round starts, and there is nothing to eat. Since nobody can grow, the round is all about making others crash.
+- **Ghetto.** There is little food, and what has been eaten does not come back. Get to the dots before the rest.
+- **Battle Royale.** The last snake alive wins. Let the others take risks and keep away from the crowd.
+
+## Things you unlock
+
+New power-ups and new looks for your snake become available as you play on. There is also a wheel of fortune that you can spin once an hour.
 
 ## Tips for Snake Arena
 
-- Boost to escape or to block, not to travel.
-- Circle around food so others cannot reach it.
-- Pick up power-ups before you attack.
-
-## Modes with other rules
-
-In Boss Hunt everyone starts big and there is no food, so it is a fight from the first second. In Ghetto mode the food is rare and does not come back.
+- Learn in Infinity mode. Without a timer you can practise turning and cutting in without hurrying.
+- Save the boost for escaping or blocking. At high speed you have less time to react, so using it just to travel is a risk.
+- Curl around a group of dots. Your body becomes a fence, and nobody else gets in without going past you.
+- Grab a power-up before you pick a fight. An extra advantage is worth most when you are close to a rival.
+- Keep an eye on the space around your head. If two snakes close in from both sides, leave early, before the gap is gone.

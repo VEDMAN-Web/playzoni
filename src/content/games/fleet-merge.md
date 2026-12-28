@@ -26,7 +26,7 @@ tags:
   - "webgl-games"
 developer: "sublevelgames"
 addedDate: 2026-11-11
-updatedDate: 2026-12-27
+updatedDate: 2026-12-28
 description: "Buy ships, merge them and place them well in Fleet Merge, a free space strategy game with bosses, heroes and three extra battle modes."
 intro: "Fleet Merge is a strategy game where your dock is also your battle line. Ships fight from the exact place where you put them, so the layout matters as much as the strength."
 controls:
@@ -37,27 +37,51 @@ popularity: 221
 status: "published"
 quick: true
 faq:
-  - q: "Do I control the battle?"
-    a: "No. You buy, merge and place the ships, and the fight plays out on its own."
-  - q: "How do I merge ships?"
-    a: "Drag one ship onto another of the same type and the same level."
+  - q: "How do you merge ships in Fleet Merge?"
+    a: "Drag a ship onto one that has the same type and the same tier. The two become one ship of the next tier."
+  - q: "Which ship beats which?"
+    a: "Lancers are strong against Artillery, Artillery against Line ships, and Line ships against Lancers."
+  - q: "Do I steer the ships in battle?"
+    a: "No. The fight runs by itself. You can only tap to change its speed, so all decisions come before it."
+  - q: "What game modes are there?"
+    a: "The Star Map is the main campaign. Beside it there are Defense, Cargo Raid and Fleet Clash."
 ---
 
 ## How to play Fleet Merge
 
-Buy Line ships, Artillery and Lancers, then drag two ships of the same type and level together to make a stronger one. Look at the enemy on the radar, move your ships around and press FIGHT. The battle then runs by itself.
+By the time a battle begins in Fleet Merge, your work is done. You buy ships, combine equal ones into stronger ones and set them up in your dock. Then you press FIGHT and watch. Each ship starts from the exact slot where you left it, so the dock is also your battle formation. If you lose, look for the reason there: it may be the wrong ship, or the right ship in the wrong place.
 
 ### Controls
 
-- **Computer:** Click a ship type to buy it, drag ships to merge or move them, and press FIGHT.
-- **Phone and tablet:** Tap a ship type to buy it, drag ships to merge or move them, and tap during a battle to change the speed.
+- **Computer:** click a ship type to buy it, drag ships to merge or move them, and press FIGHT.
+- **Phone and tablet:** tap a ship type to buy it, drag ships to merge or move them, and tap during a battle to change the speed.
+
+## Three ship types, one circle
+
+This space strategy game works like rock, paper, scissors:
+
+- **Line ships** win against Lancers.
+- **Lancers** win against Artillery.
+- **Artillery** wins against Line ships.
+
+The radar shows you the enemy fleet before the fight. Go through it target by target and put the ship that beats it in front.
+
+## Rows and sides matter
+
+The top row of the dock is the front line. Artillery should not stand there. Keep it at the back, behind ships that can take the first hits.
+
+Lancers care about direction. From the side they do a quarter more damage, and from behind half as much again. A Lancer at the edge of your formation may find a flank more easily than one in the middle. For the same reason, look at your own Artillery and ask from which side a Lancer could reach it.
+
+## Star Map, bosses and heroes
+
+The campaign is a map of sectors. You can earn three stars in each one, and bosses and huge Arks stand in your way. Heroes help you there. Nova, Valkyrie and Aegis are three of them, and the Tactics Drill is the place to learn what they do before a serious battle.
+
+The other modes ask for something different. In Defense you hold a line, in Cargo Raid you hunt convoys, and in Fleet Clash you meet the fleets of other commanders. Your rank climbs from Cadet up to Grand Admiral.
 
 ## Tips for Fleet Merge
 
-- Line ships beat Lancers, Lancers beat Artillery and Artillery beats Line ships.
-- The top row of the dock is the front line, so keep Artillery at the back.
-- Check the radar before every fight, even when the last layout worked.
-
-## The Star Map
-
-Each sector has up to three stars to earn and ends with a boss or a giant Ark. Heroes such as Nova, Valkyrie and Aegis join your fleet, and Defense, Cargo Raid and Fleet Clash offer something different from the main map.
+- Check the radar again before every battle. A formation that won the last one may be full of the wrong type for the next.
+- Do not merge everything you can. One strong ship fills one slot, but two smaller ones can block two targets.
+- Buy the type you need, not the type you already have most of. A high tier does not remove a bad match-up.
+- After a defeat, watch where your line broke first. Move one ship to fix that spot before you buy anything new.
+- Spend credits and cores on upgrades between battles, and pick up your patrol rewards and daily missions. They pay for the next improvement.
