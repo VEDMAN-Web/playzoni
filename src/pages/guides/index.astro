@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import TextPage from '../../components/TextPage.astro';
+
+const title = 'Game Guides and Tips | Playzoni';
+const description =
+  'Guides from Playzoni: rules, strategy and practical help for Sudoku, solitaire, bubble shooters, merge games, two-player games and more.';
+const guides = (await getCollection('guides')).sort((a, b) => a.data.h1.localeCompare(b.data.h1));
+---
+<TextPage title={title} description={description} canonicalPath="/guides" h1="Game guides">
+  <p>
+    Rules in plain words, strategy with worked examples, and help when something does not run as it should. Every guide
+    ends with games you can try it on.
+  </p>
+  <ul class="guide-list">
+    {guides.map((g) => (
+      <li>
+        <img src={`/thumbs/${g.data.games[0]}/s.webp`} width="72" height="72" alt="" loading="lazy" decoding="async" />
+        <div>
+          <h2><a href={`/guides/${g.id}`}>{g.data.h1}</a></h2>
+          <p>{g.data.summary}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</TextPage>
+
+<style>
+  .guide-list {
+    display: grid;
+    gap: var(--s-5);
+    margin: var(--s-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .guide-list li {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: var(--s-4);
+    align-items: start;
+  }
+  .guide-list img {
+    border-radius: var(--r-tile);
+    box-shadow: var(--sh-tile);
+  }
+  .guide-list h2 {
+    margin: 0 0 var(--s-1);
+    font: var(--t-h3);
+  }
+  .guide-list h2 a {
+    display: block;
+    padding: var(--s-3) 0 var(--s-2);
+  }
+  .guide-list p {
+    margin: 0;
+  }
+</style>

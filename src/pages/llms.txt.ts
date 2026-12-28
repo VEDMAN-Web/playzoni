@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { getCollection } from 'astro:content';
 import { getPublishedGames } from '../lib/games';
 import { publishedCategoriesFrom, countGamesIn } from '../lib/published';
 import { SITE_URL } from '../lib/seo';
@@ -6,6 +7,7 @@ import { SITE_URL } from '../lib/seo';
 // A plain list of the site for AI assistants. Built from the same data as the pages, so names and numbers always match.
 export const GET: APIRoute = async () => {
   const games = [...(await getPublishedGames())].sort((a, b) => a.data.title.localeCompare(b.data.title));
+  const guides = (await getCollection('guides')).sort((a, b) => a.data.h1.localeCompare(b.data.h1));
   const lines = [
     '# Playzoni',
     '',
@@ -21,6 +23,9 @@ export const GET: APIRoute = async () => {
     '',
     '## Categories',
     ...publishedCategoriesFrom(games).map((c) => `- [${c.name}](${SITE_URL}/${c.slug}): ${countGamesIn(games, c.slug)} games. ${c.description}`),
+    '',
+    '## Guides',
+    ...guides.map((g) => `- [${g.data.h1}](${SITE_URL}/guides/${g.id}): ${g.data.description}`),
     '',
     '## Games',
     ...games.map((g) => `- [${g.data.title}](${SITE_URL}/game/${g.data.slug}): ${g.data.description}`),

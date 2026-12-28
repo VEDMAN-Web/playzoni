@@ -1,6 +1,6 @@
 ---
 import { previewFields } from '../../lib/preview';
-import { render } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -65,6 +65,8 @@ const tiles = related.map(toItem);
 const sameCategory = games.filter((g) => g.data.categories.includes(d.categories[0])).sort((a, b) => a.data.slug.localeCompare(b.data.slug));
 const at = sameCategory.findIndex((g) => g.data.slug === slug);
 const alike = [...sameCategory.slice(at + 1), ...sameCategory.slice(0, at), ...related.filter((g) => !sameCategory.includes(g))].slice(0, 4);
+// Guides that name this game (src/content/guides).
+const guides = (await getCollection('guides')).filter((x) => x.data.games.includes(slug!)).slice(0, 2);
 const firstSentence = (text: string): string => text.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? text;
 
 const { Content } = await render(entry);
@@ -198,6 +200,16 @@ const jsonLd = [videoGameLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
             return i < 0 ? <li>{link}: {text}</li> : <li>{text.slice(0, i)}{link}{text.slice(i + g.data.title.length)}</li>;
           })}
         </ul>
+        {guides.length > 0 && (
+          <>
+            <h2>Guides</h2>
+            <ul>
+              {guides.map((x) => (
+                <li><a href={`/guides/${x.id}`}>{x.data.h1}</a></li>
+              ))}
+            </ul>
+          </>
+        )}
       </section>
 
       {d.faq.length > 0 && (

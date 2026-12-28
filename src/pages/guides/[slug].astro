@@ -1,0 +1,145 @@
+---
+import { getCollection, render } from 'astro:content';
+import TextPage from '../../components/TextPage.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { getPublishedGames } from '../../lib/games';
+import { SITE_NAME, SITE_URL } from '../../lib/seo';
+
+// One guide (src/content/guides/<slug>.md): the text, its questions, the games it names and three more guides.
+export async function getStaticPaths() {
+  return (await getCollection('guides')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const path = `/guides/${entry.id}`;
+
+const published = await getPublishedGames();
+const games = d.games.map((slug) => published.find((g) => g.data.slug === slug)).filter((g) => g !== undefined);
+
+// The next three guides in A to Z order, so every guide is linked from others.
+const all = (await getCollection('guides')).sort((a, b) => a.id.localeCompare(b.id));
+const at = all.findIndex((g) => g.id === entry.id);
+const more = [...all.slice(at + 1), ...all.slice(0, at)].slice(0, 3);
+
+const iso = (date: Date): string => date.toISOString().slice(0, 10);
+const longDate = d.updated.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Guides', path: '/guides' },
+  { name: d.h1, path },
+];
+const publisher = { '@type': 'Organization', name: SITE_NAME, url: SITE_URL };
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.h1,
+    description: d.description,
+    datePublished: iso(d.published),
+    dateModified: iso(d.updated),
+    image: `${SITE_URL}/thumbs/${d.games[0]}/l.webp`,
+    author: publisher,
+    publisher,
+    mainEntityOfPage: `${SITE_URL}${path}`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${SITE_URL}${c.path === '/' ? '' : c.path}` })),
+  },
+];
+---
+<TextPage title={d.title} description={d.description} canonicalPath={path} h1={d.h1}>
+  <JsonLd data={jsonLd} />
+  <p class="meta"><a href="/guides">All guides</a> <span>Updated {longDate}</span></p>
+
+  <Content />
+
+  {d.faq.length > 0 && (
+    <>
+      <h2>Questions</h2>
+      {d.faq.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </>
+      ))}
+    </>
+  )}
+
+  <h2>Games in this guide</h2>
+  <ul class="games">
+    {games.map((g) => (
+      <li>
+        <a href={`/game/${g.data.slug}`}>
+          <img src={`/thumbs/${g.data.slug}/s.webp`} srcset={`/thumbs/${g.data.slug}/s.webp 1x, /thumbs/${g.data.slug}/m.webp 2x`} width="94" height="94" alt="" loading="lazy" decoding="async" />
+          <span>{g.data.title}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>More guides</h2>
+  <ul>
+    {more.map((g) => (
+      <li><a href={`/guides/${g.id}`}>{g.data.h1}</a></li>
+    ))}
+  </ul>
+</TextPage>
+
+<style>
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-1) var(--s-4);
+    font: var(--t-small);
+  }
+  .meta a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  :global(.text-card h3) {
+    margin: var(--s-4) 0 var(--s-1);
+    font: var(--t-h3);
+  }
+  :global(.text-card ul:not(.games)),
+  :global(.text-card ol) {
+    margin: 0 0 var(--s-3);
+    padding-left: var(--s-5);
+  }
+  :global(.text-card ul:not(.games)) {
+    list-style: disc;
+  }
+  :global(.text-card ol) {
+    list-style: decimal;
+  }
+  :global(.text-card li) {
+    margin-bottom: var(--s-2);
+  }
+  .games {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(94px, 1fr));
+    gap: var(--s-4);
+    margin: var(--s-3) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .games a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+  }
+  .games img {
+    display: block;
+    margin: 0 auto var(--s-2);
+    border-radius: var(--r-tile);
+    box-shadow: var(--sh-tile);
+  }
+  .games span {
+    font: var(--t-tile);
+  }
+</style>

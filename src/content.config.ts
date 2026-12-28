@@ -52,4 +52,19 @@ const categories = defineCollection({
   }),
 });
 
-export const collections = { games, categories };
+// Guides (/guides): longer articles about kinds of games. Body in markdown; `games` are the games shown at the end.
+const guides = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
+  schema: z.object({
+    title: z.string().min(1).max(60),
+    h1: z.string().min(1),
+    description: z.string().min(120).max(155),
+    summary: z.string().min(1),
+    published: z.coerce.date(),
+    updated: z.coerce.date(),
+    games: z.array(z.string()).min(1).max(8),
+    faq: z.array(z.object({ q: z.string().min(1), a: z.string().min(1) })).max(5).default([]),
+  }),
+});
+
+export const collections = { games, categories, guides };

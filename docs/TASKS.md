@@ -330,6 +330,11 @@ All tasks: follow DESIGN §Poki parity v2. After each task, take screenshots at 
 - Do: `AdSlot` loads AdSense only when `PUBLIC_ADS_ENABLED=true`; slots exactly per PRD §11 with reserved sizes (no CLS); `public/ads.txt` from env; consent via Google's own CMP (owner enables in AdSense). 
 - Done when: CLS still ≤ 0.05 with ads on; no ad inside or over the player.
 
+### T6.2 — Guides section
+- status: done · deps: T6.1
+- Do: `/guides` with 10 original guides that link to published games; footer link; guide links on game pages.
+- Done when: `npm run check` passes and the pages work at 360, 390, 768 and 1280px.
+
 ---
 ## Phase 7 — Accounts (docs/ACCOUNTS.md) — after launch of the guest site
 ### T7.1 — API skeleton
