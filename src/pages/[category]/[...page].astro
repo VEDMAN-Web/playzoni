@@ -1,4 +1,5 @@
 ---
+import AdSlot from '../../components/AdSlot.astro';
 import { categoryPictures } from '../../lib/category-image';
 import { previewFields } from '../../lib/preview';
 import { getCollection, render } from 'astro:content';
@@ -161,7 +162,7 @@ const faqLd =
     : null;
 const jsonLd = [collectionLd, itemListLd, breadcrumbLd, ...(faqLd && isFirst ? [faqLd] : [])];
 ---
-<BaseLayout title={pageTitle} description={pageDescription} canonicalPath={canonicalPath} noindex={!indexable} mainClass="has-grid">
+<BaseLayout title={pageTitle} description={pageDescription} canonicalPath={canonicalPath} noindex={!indexable} mainClass="has-grid" ads={isFirst && indexable}>
   <Header slot="header" box={false} />
 
   <GameGrid
@@ -209,7 +210,11 @@ const jsonLd = [collectionLd, itemListLd, breadcrumbLd, ...(faqLd && isFirst ? [
     </nav>
   )}
 
+  <AdSlot variant="band" />
+
   <MoreRows excludeCategory={slug} />
+
+  <AdSlot variant="band" />
 
   {isFirst && (Content || faq.length > 0) && (
     <SeoCard label={`About ${cat.name}`}>

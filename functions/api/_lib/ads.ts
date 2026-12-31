@@ -8,7 +8,7 @@ export type AdsSetting = {
   client: string;
   unit: string;
   europe: boolean;
-  spots: { side: boolean; strip: boolean; phone: boolean };
+  spots: { side: boolean; strip: boolean; phone: boolean; band: boolean };
   extraTxt: string;
 };
 
@@ -31,10 +31,10 @@ export function adsAllowed(a: AdsSetting, country: string): boolean {
   return a.europe || (/^[A-Z]{2}$/.test(country) && country !== 'XX' && !CONSENT.has(country));
 }
 
-/** The small script game pages load first: it opens the ad boxes before the first paint, so nothing jumps later. */
+/** The small script pages with ads load first: it opens the ad boxes before the first paint, so nothing jumps later. */
 export function bootScript(a: AdsSetting, country: string): string {
   if (!adsAllowed(a, country)) return '/* no ads */';
-  const spots = (['side', 'strip', 'phone'] as const).filter((s) => a.spots?.[s]);
+  const spots = (['side', 'strip', 'phone', 'band'] as const).filter((s) => a.spots?.[s]);
   if (!spots.length) return '/* no ads */';
   const data = JSON.stringify({ client: `ca-${a.client}`, unit: a.unit });
   return `window.pzAds=${data};document.documentElement.classList.add(${spots.map((s) => `'ads-${s}'`).join(',')});`;

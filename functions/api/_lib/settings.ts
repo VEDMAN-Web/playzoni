@@ -74,7 +74,7 @@ export const SETTINGS: Record<string, Spec> = {
   ads: {
     role: 'owner',
     label: 'Ads',
-    fallback: { enabled: false, client: '', unit: '', europe: false, spots: { side: true, strip: true, phone: true }, extraTxt: '' },
+    fallback: { enabled: false, client: '', unit: '', europe: false, spots: { side: true, strip: true, phone: true, band: true }, extraTxt: '' },
     check: (v) => {
       if (!isObj(v)) return 'ads must be an object';
       const client = (str(v.client, 60) ?? '').trim().replace(/^ca-/, '');
@@ -88,7 +88,7 @@ export const SETTINGS: Record<string, Spec> = {
       if (lines.length > 500) return 'Other ads.txt lines: at most 500 lines';
       const bad = lines.find((l) => !/^(#.*|[a-z0-9.-]+\.[a-z]{2,}\s*,\s*[^,\s]+\s*,\s*(DIRECT|RESELLER)(\s*,\s*[a-z0-9]+)?(\s*#.*)?)$/i.test(l));
       if (bad) return `Other ads.txt lines: this line is not right: ${bad.slice(0, 80)}`;
-      return { enabled, client, unit, europe: v.europe === true, spots: { side: spots.side === true, strip: spots.strip === true, phone: spots.phone === true }, extraTxt: lines.join('\n') };
+      return { enabled, client, unit, europe: v.europe === true, spots: { side: spots.side === true, strip: spots.strip === true, phone: spots.phone === true, band: spots.band === true }, extraTxt: lines.join('\n') };
     },
   },
 };
