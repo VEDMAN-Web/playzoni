@@ -72,6 +72,6 @@ If something goes missing, try these:
 
 **[Shape Transform Race](/game/shape-transform-race)** is the easiest on the keyboard, because nobody has to hold a key. Player 1 changes shape with A, S and D, player 2 with J, K and L. If your keyboard drops key presses, start here.
 
-**[Basket Sport Stars](/game/basket-sport-stars)** is quick arcade basketball. The keys for both players are on the start screen, so take a look before the first ball.
+**[Basket Sport Stars](/game/basket-sport-stars)** is quick arcade basketball. Player 1 moves with A and D, jumps with W and attacks with S. Player 2 does the same with the left, right, up and down arrows. To shoot, both hold their jump key and let go.
 
 There are more on the [2 player games](/two-player-games) page. If you would rather play with each of you on your own device, look at the [multiplayer games](/multiplayer-games) instead.

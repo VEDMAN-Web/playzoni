@@ -19,7 +19,7 @@ export async function startAdsExtras(target: HTMLElement): Promise<void> {
   const [me, settings] = await Promise.all([getMe(), apiGet<{ values: { ads?: Partial<AdsSetting> } }>('settings')]);
   const off = !can(me, 'owner');
   const ads = settings.values.ads ?? {};
-  const spots = ads.spots ?? { side: true, strip: true, phone: true };
+  const spots = ads.spots ?? { side: true, strip: true, phone: true, band: true };
 
   const client = el('input', { type: 'text', autocomplete: 'off', spellcheck: 'false', placeholder: 'pub-1234567890123456', disabled: off });
   client.value = ads.client ?? '';
@@ -28,9 +28,10 @@ export async function startAdsExtras(target: HTMLElement): Promise<void> {
   const extra = el('textarea', { rows: '4', spellcheck: 'false', placeholder: 'example.com, 12345, DIRECT, abc123', disabled: off });
   extra.value = ads.extraTxt ?? '';
   const [enabledRow, enabled] = check('Show ads on the site', ads.enabled === true, off);
-  const [sideRow, side] = check('Computer: right of the game', spots.side, off);
-  const [stripRow, strip] = check('Computer: under the game', spots.strip, off);
-  const [phoneRow, phone] = check('Phone and tablet: under the game', spots.phone, off);
+  const [sideRow, side] = check('Computer: side box', spots.side, off);
+  const [stripRow, strip] = check('Computer: wide strip below the game', spots.strip, off);
+  const [phoneRow, phone] = check('Phone and tablet: below the game', spots.phone, off);
+  const [bandRow, band] = check('Home, category and guide pages, and in the game text', spots.band !== false, off);
   const [europeRow, europe] = check('Show ads in Europe, the UK and Switzerland', ads.europe === true, off);
 
   const status = el('p', { class: 'adm-status', role: 'status' });
@@ -59,7 +60,7 @@ export async function startAdsExtras(target: HTMLElement): Promise<void> {
     el('div', {}, field('Publisher ID', client), help('Publisher ID', 'In AdSense, open Account, then Settings, then Account information. Copy the ID that starts with pub- and paste it here. This connects your site to Google.')),
     el('div', {}, field('Ad unit ID', unit), help('Ad unit ID', 'After Google approves the site: in AdSense, open Ads, then By ad unit, then Display ads. Make one ad and copy the number after data-ad-slot. Only the number, not the whole code.')),
     el('div', {}, enabledRow, help('Show ads', 'Switch this on after Google approves the site. Switch it off any time: ads stop within a few minutes. Keep "Auto ads" off in AdSense, or Google may put ads in places that spoil the games.')),
-    el('fieldset', { class: 'adm-fieldset' }, el('legend', { class: 'adm-label' }, 'Where ads show (game pages)'), sideRow, stripRow, phoneRow),
+    el('fieldset', { class: 'adm-fieldset' }, el('legend', { class: 'adm-label' }, 'Where ads show'), sideRow, stripRow, phoneRow, bandRow, help('Where ads show', 'Ads stay about 150 pixels or more away from the game. Google asks for this: ads that touch a game get wrong clicks, and Google can close the account for that.')),
     el('div', {}, europeRow, help('Europe', 'Google needs a consent message there first. In AdSense, open Privacy and messaging, make the European regulations message, and publish it. Then tick this box.')),
     el('div', {}, field('Other ads.txt lines', extra), help('Other ads.txt lines', 'Optional. If a game provider such as GameMonetize gives you ads.txt lines, paste them here, one per line. Google\'s own line is added for you.')),
     el('div', { class: 'adm-form-actions' }, el('button', { class: 'adm-btn adm-btn-primary', type: 'submit', disabled: off }, 'Save')),
@@ -72,7 +73,7 @@ export async function startAdsExtras(target: HTMLElement): Promise<void> {
       client: client.value,
       unit: unit.value,
       europe: europe.checked,
-      spots: { side: side.checked, strip: strip.checked, phone: phone.checked },
+      spots: { side: side.checked, strip: strip.checked, phone: phone.checked, band: band.checked },
       extraTxt: extra.value,
     };
     try {

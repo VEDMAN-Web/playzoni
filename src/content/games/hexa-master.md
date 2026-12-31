@@ -13,7 +13,7 @@ categories:
 tags: []
 developer: "Good People Games"
 addedDate: 2026-11-11
-updatedDate: 2026-12-27
+updatedDate: 2026-12-28
 description: "Stack coloured hexagons, start chain reactions and clear the grid in Hexa Master. A calm sorting puzzle you can play free in your browser."
 intro: "Hexa Master is a sorting puzzle with stacks of coloured hexagon tiles. Put the right stacks next to each other and the matching colours move together."
 controls:
@@ -24,23 +24,44 @@ popularity: 286
 status: "published"
 quick: true
 faq:
-  - q: "What is a chain reaction?"
-    a: "One merge uncovers a new colour, and that colour then merges with the next stack."
-  - q: "Is there help on hard levels?"
-    a: "Yes, there are boosters."
+  - q: "How do you play Hexa Master?"
+    a: "Drag stacks of coloured hexagons onto the grid. Layers of the same colour merge when their stacks are next to each other."
+  - q: "What is a chain reaction in Hexa Master?"
+    a: "It is one merge that starts another. The first merge uncovers a new colour, and that colour matches a stack beside it."
+  - q: "What can I do when the grid is almost full?"
+    a: "Use a booster. If you have none left, look for the spot where a stack can merge at once, because every merge helps to make space."
 ---
 
 ## How to play Hexa Master
 
-Place each new stack on the grid. When neighbouring stacks have the same colour, the layers merge, and that can set off the next merge. The puzzle is lost when you have no room left, so space is as important as colour.
+Each piece in Hexa Master is a small tower of hexagon tiles, and one tower can hold several colours. You drag it to a free cell on the grid. If a stack next to it shows the same colour on top, the matching layers move together and merge.
+
+Your real problem is space. Every stack you put down takes a cell, and merging is how you get room back. Run out of free cells and the level is lost.
 
 ### Controls
 
-- **Computer:** Drag stacks onto the grid with the mouse.
-- **Phone and tablet:** Drag stacks onto the grid with your finger.
+- **Computer:** drag a stack onto the grid with the mouse.
+- **Phone and tablet:** drag it with your finger.
+
+## How a chain reaction works
+
+Think of a stack with two red tiles on top and blue ones below. Put it beside another red stack, and the red layers leave. Now blue is on top. If a blue stack is waiting on the other side, the next merge starts by itself, without another move from you.
+
+So a chain is something you prepare. The colour on top decides what happens now, and the colour under it decides what can happen next. Read both before you let go of the stack.
+
+## Where to put a stack that fits nowhere
+
+Sometimes a stack matches nothing on the grid. If you have to place it anyway, two places do little harm:
+
+- **At the edge.** A cell there has fewer neighbours, so you block less.
+- **Beside a stack that hides its colour further down.** When the layers above are gone, the two can meet.
+
+The worst place is the middle of the grid, between stacks that were about to merge.
 
 ## Tips for Hexa Master
 
-- Keep the centre of the grid free, because it touches the most cells.
-- Place a stack where two of its colours can merge, not only the top one.
-- Save boosters for a full board.
+- Keep the centre open for as long as you can. A cell in the middle touches the most other cells, so a stack there has the most chances to merge.
+- Collect one colour in one area. If your yellow stacks lie all over the grid, they never meet.
+- Before you place a stack for a small merge, check if another cell gives you two merges in a row. The longer chain frees more space for the same move.
+- Do not use a booster while you still have good moves. It is worth the most on a board that is nearly full.
+- Take your time at the start of a level. Early stacks decide which colours end up next to each other later.

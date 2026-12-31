@@ -12,9 +12,10 @@ interface Props {
   canonicalPath: string;
   h1: string;
   noindex?: boolean;
+  ads?: boolean;
 }
 
-const { title, description, canonicalPath, h1, noindex = false } = Astro.props;
+const { title, description, canonicalPath, h1, noindex = false, ads = false } = Astro.props;
 
 // Every page carries JSON-LD (CLAUDE.md "Always"); a text page is a WebPage inside the site.
 const webPage = {
@@ -26,7 +27,7 @@ const webPage = {
   isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL },
 };
 ---
-<BaseLayout title={title} description={description} canonicalPath={canonicalPath} noindex={noindex}>
+<BaseLayout title={title} description={description} canonicalPath={canonicalPath} noindex={noindex} ads={ads}>
   <Header slot="header" />
 
   <script type="application/ld+json" set:html={JSON.stringify(webPage)} />

@@ -7,7 +7,7 @@ import { finish, same } from '../test-kit';
 import { openDb } from './d1-shim';
 
 const ID = 'pub-1234567890123456';
-const all = { side: true, strip: true, phone: true };
+const all = { side: true, strip: true, phone: true, band: true };
 const check = (v: unknown): unknown => SETTINGS.ads.check(v);
 const on = check({ enabled: true, client: `ca-${ID}`, unit: '1234567890', spots: all }) as AdsSetting;
 same(on.client, ID, 'ca- in front of the ID is removed');
@@ -26,6 +26,8 @@ same(adsAllowed({ ...on, europe: true }, 'RU'), false, 'never in Russia');
 same(bootScript({ ...on, enabled: false }, 'IN'), '/* no ads */', 'switch off: no ads');
 same(bootScript({ enabled: true, slots: {} } as unknown as AdsSetting, 'IN'), '/* no ads */', 'an old saved value is safe');
 same(bootScript(on, 'IN').includes(`ca-${ID}`), true, 'boot script carries the client');
+same(bootScript(on, 'IN').includes("'ads-band'"), true, 'the places between sections open too');
+same(bootScript({ ...on, spots: { side: true, strip: true, phone: true } } as unknown as AdsSetting, 'IN').includes('ads-band'), false, 'an old saved value keeps the new places closed');
 
 const db = openDb();
 const get = (): Promise<Response> => adsTxtGet({ request: new Request('https://playzoni.com/ads.txt'), env: { DB: db }, params: {}, data: {}, next: async () => new Response(), waitUntil: () => undefined } as PagesContext);

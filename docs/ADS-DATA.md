@@ -43,6 +43,8 @@ The "smart" part is **who sees which ad layout and network**, decided by country
 ## 4. Ad placements (best-performing slots that keep the site usable)
 Slots are reserved boxes with fixed sizes (no layout shift), always labelled "Advertisement", never inside or over the game, never looking like a game tile or a Play button. Sizes are the standard ones that earn most.
 
+**Update, 31 Dec 2026 (T6.4, this replaces the game page positions below):** Google strongly recommends at least 150px between a game and an ad (support.google.com/adsense/answer/2768340), because wrong clicks beside a game can close the account. So G1, G3 and M1 now sit at least one row of tiles away from the player and its bar (160px or more at every width), and G1 is at the top right only from 1810px. New places ("band", 728x90 or 336x280/300x250): home and category pages before and after the game rows, guide pages after the text, and the game text before the FAQ. Each ad is requested just before it comes into view. No ad is ever placed or styled to get clicks by mistake.
+
 ### Game page — desktop (≥1024)
 | Slot | Size | Where | Why |
 |---|---|---|---|

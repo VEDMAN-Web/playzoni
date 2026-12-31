@@ -1,8 +1,9 @@
 ---
-// Reserved ad block on game pages (docs/DESIGN.md §V2.4, docs/PRD.md §11). Hidden until /ads-boot.js says ads run for this
+// Reserved ad block (docs/DESIGN.md §V2.4, docs/PRD.md §11). `side`, `strip` and `phone` sit in the tile grid of a game page;
+// `band` sits in the text or between sections (home, category, guide, game text). Hidden until /ads-boot.js says ads run for this
 // visitor (the page's CSS opens the box before the first paint, so nothing jumps). src/lib/ads.ts puts the ad in.
 interface Props {
-  variant: 'side' | 'strip' | 'phone';
+  variant: 'side' | 'strip' | 'phone' | 'band';
 }
 
 const { variant } = Astro.props;
@@ -11,6 +12,11 @@ const { variant } = Astro.props;
   <div class="ad-box" data-ad={variant}></div>
   <span class="ad-label" aria-hidden="true">Advertisement</span>
 </div>
+
+<script>
+  import { startAds } from '../lib/ads';
+  startAds();
+</script>
 
 <style>
   /* The label sits under the ad block (10px, wide letter-spacing); beside the wide strip it runs vertically along the right edge. */
@@ -45,6 +51,24 @@ const { variant } = Astro.props;
   .ad-phone .ad-box {
     flex: none;
     height: 100px;
+  }
+  /* Between sections: 728x90 where it fits, otherwise the 336x280 or 300x250 box. The height is reserved, so nothing jumps. */
+  .ad-band {
+    display: none;
+    container-type: inline-size;
+    height: auto;
+    margin: var(--s-6) 0;
+  }
+  :global(.ads-band) .ad-band {
+    display: block;
+  }
+  .ad-band .ad-box {
+    height: 280px;
+  }
+  @container (min-width: 728px) {
+    .ad-band .ad-box {
+      height: 90px;
+    }
   }
   .ad-strip {
     flex-direction: row;

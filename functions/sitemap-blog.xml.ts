@@ -9,8 +9,9 @@ export const onRequestGet = async (context: PagesContext): Promise<Response> => 
   if (hit) return hit;
   const games = await loadGames(context.env, context.request);
   const posts = await eligible(context.env.DB, games, minPlayers(context.env)).catch(() => []);
-  const urls = posts.map((p) => `<url><loc>https://playzoni.com/blog/${p.game.slug}</loc><lastmod>${p.published}</lastmod></url>`);
-  if (posts.length) urls.unshift(`<url><loc>https://playzoni.com/blog</loc><lastmod>${posts[0].published}</lastmod></url>`);
+  // Only the list: the posts themselves are noindex (functions/blog/[slug].ts).
+  const urls: string[] = [];
+  if (posts.length) urls.push(`<url><loc>https://playzoni.com/blog</loc><lastmod>${posts[0].published}</lastmod></url>`);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join('')}</urlset>\n`;
   const response = new Response(xml, {
     headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=600, s-maxage=3600' },

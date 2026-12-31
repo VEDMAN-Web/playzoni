@@ -47,6 +47,8 @@ export const onRequestGet = async (context: PagesContext): Promise<Response> => 
     jsonLd: postJsonLd(post),
     ogImage: game.og,
     ogType: 'article',
+    // Template text: visitors can read it, search engines are pointed to the game page and /guides instead (28 Dec 2026, AdSense).
+    noindex: true,
   });
   const response = html(page);
   if (cache) context.waitUntil(cache.put(key, response.clone()));
