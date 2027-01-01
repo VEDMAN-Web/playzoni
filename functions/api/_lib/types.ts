@@ -38,6 +38,8 @@ export interface Env {
   ACCESS_AUD?: string;
   /** Comma-separated emails that are always Owner (so the first owner can get in before the team table has rows). */
   ADMIN_OWNER_EMAILS?: string;
+  /** Replaces the built-in public key for one-time sign-in tickets (local tests). */
+  ENTER_PUBLIC_KEY?: string;
   /** GitHub App (content commits). The private key is a secret. */
   GITHUB_APP_ID?: string;
   GITHUB_APP_INSTALLATION_ID?: string;

@@ -586,6 +586,10 @@ Rules for every Phase 9 task (each task repeats them in its "Always" line):
 - Always: mobile-first (360px+); no layout shift; design tokens; pages readable with JS off; no long dashes; `npm run check` passes; check at 360/390/768/1280.
 
 ---
+### T10.18 — One-click sign-in with a one-time ticket (owner, 1 Jan 2027)
+- status: done · deps: T10.5 · docs: STATUS row of 1 Jan 2027
+- Accept: a ticket signs the owner in once, within one minute; any other ticket is refused; password sign-in still works.
+
 ## Phase 11 — Ads and audience data (docs/ADS-DATA.md) — after AdSense approval (T6.1) and Phase 10 tracking
 - Shared rules for every task: never fingerprint, never store raw IPs, never sell or share visitor data, never infer age/gender/income; every slot reserved (no CLS), labelled "Advertisement", never in/over the player or in panels; mobile-first; `npm run check`; check at 360/390/768/1280; no invented numbers.
 ### T11.1 — Geo + device context endpoint
