@@ -60,6 +60,8 @@ const adminConfigEnabled = import.meta.env.PUBLIC_ADMIN_CONFIG_ENABLED === 'true
         />
       ) : null
     }
+    {/* Tells Google which AdSense account this site belongs to (public ID, same as in /ads.txt). */}
+    <meta name="google-adsense-account" content="ca-pub-3167314989209224" />
     <script is:inline defer src="/ga.js"></script>
     {ads && <script is:inline src="/ads-boot.js"></script>}
   </head>
