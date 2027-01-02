@@ -14,10 +14,23 @@ function sizeFor(box: HTMLElement): [number, number] {
   return width >= 320 ? [320, 100] : [300, 100];
 }
 
+function loadCode(client: string): void {
+  const s = document.createElement('script');
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
+  document.head.append(s);
+}
+
 function start(client: string, unit: string): void {
   const w = window as unknown as { adsbygoogle?: Queue };
   const queue = (w.adsbygoogle ??= [] as unknown as Queue);
   queue.requestNonPersonalizedAds = 1;
+  // Ads are switched off: load only the code, so Google finds it while it reviews the site. No boxes, no ads.
+  if (!unit) {
+    loadCode(client);
+    return;
+  }
   const test = !/^(www\.)?playzoni\.com$/.test(location.hostname);
   let loaded = false;
 
@@ -33,11 +46,7 @@ function start(client: string, unit: string): void {
     (w.adsbygoogle ?? queue).push({});
     if (loaded) return;
     loaded = true;
-    const s = document.createElement('script');
-    s.async = true;
-    s.crossOrigin = 'anonymous';
-    s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
-    document.head.append(s);
+    loadCode(client);
   };
 
   // A box that is not shown at this screen size never comes into view, so it never asks for an ad.

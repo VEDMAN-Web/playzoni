@@ -27,13 +27,21 @@ export function adsTxt(a: AdsSetting): string {
 
 /** Ads run for this country? An unknown country is treated like Europe. */
 export function adsAllowed(a: AdsSetting, country: string): boolean {
-  if (!a.enabled || !a.client || !a.unit || NEVER.has(country)) return false;
+  return a.enabled === true && Boolean(a.unit) && codeAllowed(a, country);
+}
+
+/** The plain AdSense code (no ads) may load for this country: Google looks for it on the pages while it reviews the site. */
+function codeAllowed(a: AdsSetting, country: string): boolean {
+  if (!a.client || NEVER.has(country)) return false;
   return a.europe || (/^[A-Z]{2}$/.test(country) && country !== 'XX' && !CONSENT.has(country));
 }
 
 /** The small script pages with ads load first: it opens the ad boxes before the first paint, so nothing jumps later. */
 export function bootScript(a: AdsSetting, country: string): string {
-  if (!adsAllowed(a, country)) return '/* no ads */';
+  if (!adsAllowed(a, country)) {
+    // Ads off: only the code, no boxes and no ads (src/lib/ads.ts).
+    return !a.enabled && codeAllowed(a, country) ? `window.pzAds=${JSON.stringify({ client: `ca-${a.client}`, unit: '' })};` : '/* no ads */';
+  }
   const spots = (['side', 'strip', 'phone', 'band'] as const).filter((s) => a.spots?.[s]);
   if (!spots.length) return '/* no ads */';
   const data = JSON.stringify({ client: `ca-${a.client}`, unit: a.unit });
